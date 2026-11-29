@@ -1,61 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-11-28T12:09:01+09:00",
+  "generated_at": "2026-11-29T10:55:40+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-11-28",
-      "name": "ナナコロビヤオキ ナナコロビヤオキ 東名阪Zepp Tour -天下一舞闘会- 桶狭間の戦い",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "17:00",
-      "end": "19:30",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-19505607c514"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "BIGBANG BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN JAPAN",
-      "venue": "京セラドーム大阪",
-      "category": "concert",
-      "start": "17:00",
-      "end": "20:00",
-      "attendance": 45000,
-      "audience": "general",
-      "notes": "終了時刻はドームイベントの標準3時間で推定",
-      "source": "kyoceradome-osaka.jp",
-      "id": "osaka-a48ee95a369e"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "矢沢永吉",
-      "venue": "大阪城ホール",
-      "category": "concert",
-      "start": "17:00",
-      "end": "20:00",
-      "attendance": 16000,
-      "audience": "general",
-      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
-      "source": "osaka-johall.com",
-      "id": "osaka-017f19134149"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "QUEENS OF THE STONE AGE You’ll see Queens of the Stone Age World Tour",
-      "venue": "Zepp Namba",
-      "category": "concert",
-      "start": "18:00",
-      "end": "20:30",
-      "attendance": 2500,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-5580afd85f77"
-    },
     {
       "date": "2026-11-29",
       "name": "秋山黄色 / 音羽ｰotoha- / Q.I.S.(北澤ゆうほ) / SIX LOUNGE / BURNOUT SYNDROMES / FLOW MC：田中乃絵(FM802) / 樋口大喜(FM802) ⼤阪国際⽂化芸術プロジェクト「JAPANIMATION ROCKS」",
@@ -224,41 +172,25 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-15631207aa78"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "藤井風 Fujii Kaze Prema World Tour",
+      "venue": "京セラドーム大阪",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 45000,
+      "audience": "general",
+      "notes": "終了時刻はドームイベントの標準3時間で推定",
+      "source": "kyoceradome-osaka.jp",
+      "id": "osaka-ed9b5cb4fd62"
     }
   ],
   "weather": {
-    "2026-11-28": {
-      "weather_code": "200",
-      "weather": "くもり　所により　雨　で　雷を伴う",
-      "pop_max": 30,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 30
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 30
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 30
-        }
-      ],
-      "temp_min": 19,
-      "temp_max": 19
-    },
     "2026-11-29": {
-      "weather_code": "210",
-      "weather": "くもり　昼過ぎ　から　時々　晴れ　所により　昼前　まで　雨　で　雷を伴う",
+      "weather_code": "201",
+      "weather": "くもり　時々　晴れ　所により　昼過ぎ　まで　雨",
       "pop_max": 20,
       "hourly": [
         {
@@ -274,106 +206,107 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 20
         }
       ],
-      "temp_min": 9,
+      "temp_min": 14,
       "temp_max": 14
     },
     "2026-11-30": {
-      "weather_code": "101",
-      "weather": "晴れ　時々　くもり",
-      "pop_max": 10,
-      "temp_min": 6,
-      "temp_max": 16,
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 6,
+      "temp_max": 16
     },
     "2026-12-01": {
       "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 11,
+      "weather": "晴れ　時々　くもり",
+      "pop_max": 10,
+      "temp_min": 10,
       "temp_max": 19,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 10
         }
       ]
     },
     "2026-12-02": {
       "weather_code": "101",
-      "pop_max": 20,
+      "pop_max": 10,
       "temp_min": 11,
       "temp_max": 19,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 10
         }
       ]
     },
     "2026-12-03": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 11,
+      "temp_min": 12,
       "temp_max": 18,
       "hourly": [
         {
@@ -399,38 +332,66 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-04": {
-      "weather_code": "201",
-      "pop_max": 30,
+      "weather_code": "101",
+      "pop_max": 20,
       "temp_min": 12,
-      "temp_max": 19,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 20
         }
       ]
     },
     "2026-12-05": {
-      "weather_code": "202",
-      "pop_max": 50,
+      "weather_code": "200",
+      "pop_max": 40,
       "temp_min": 12,
       "temp_max": 18,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 40
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 40
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 40
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 40
+        }
+      ]
+    },
+    "2026-12-06": {
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 13,
+      "temp_max": 17,
       "hourly": [
         {
           "start_min": 0,
@@ -470,7 +431,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "osaka_johall",
-      "count": 6
+      "count": 5
     }
   ],
   "errors": [

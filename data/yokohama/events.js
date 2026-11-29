@@ -1,61 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-11-28T12:08:46+09:00",
+  "generated_at": "2026-11-29T10:55:25+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-11-28",
-      "name": "WATWING WATWING Zepp Live Tour「love」（1回目）",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "14:00",
-      "end": "16:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 13:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-9531ceba02f5"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "THE IDOLM＠STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ~ for your ONE ~",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "17:00",
-      "end": "20:00",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 15:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-1fab2ca34b16"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "L'Arc-en-Ciel 35th L'Anniversary TOUR",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "17:00",
-      "end": "20:00",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-8124c7bd0617"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "WATWING WATWING Zepp Live Tour「love」（2回目）",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "18:00",
-      "end": "20:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-7e7d37f6bb05"
-    },
     {
       "date": "2026-11-29",
       "name": "関 智一（源九郎義経 役）高橋直純（ヒノエ 役）井上和彦（梶原景時 役）保志総一朗（平 敦盛 役）浜田賢二（銀／平 知盛 役）鳥海浩輔（藤原泰衡 役）【声の出演】 宮田幸季（武蔵坊弁慶 役） ネオロマンス♡フェスタ 遙かなる時空の中で３ 平泉の夢（1回目）",
@@ -250,39 +198,52 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "k-arena.com",
       "id": "yokohama-8d0c70e9aebd"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "2026 AND2BLE FAN-CON ＜W!nter inside＞ In Yokohama",
+      "venue": "Kアリーナ横浜",
+      "category": "concert",
+      "start": "16:00",
+      "end": "19:00",
+      "attendance": 20000,
+      "audience": "youth",
+      "notes": "OPEN 14:30。終了時刻は大型アリーナ公演の標準3時間で推定",
+      "source": "k-arena.com",
+      "id": "yokohama-324d5db3235d"
     }
   ],
   "weather": {
-    "2026-11-28": {
-      "weather_code": "311",
-      "weather": "雨　昼過ぎ　から　くもり　後　晴れ",
-      "pop_max": 10,
+    "2026-11-29": {
+      "weather_code": "211",
+      "weather": "くもり　昼過ぎ　から　晴れ　所により　昼前　雨",
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 0
         }
       ],
-      "temp_min": 18,
-      "temp_max": 18
+      "temp_min": 15,
+      "temp_max": 15
     },
-    "2026-11-29": {
+    "2026-11-30": {
       "weather_code": "100",
       "weather": "晴れ",
       "pop_max": 0,
@@ -308,71 +269,43 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 10,
-      "temp_max": 15
-    },
-    "2026-11-30": {
-      "weather_code": "100",
-      "weather": "晴れ",
-      "pop_max": 10,
       "temp_min": 7,
-      "temp_max": 16,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 10
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 10
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 10
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 10
-        }
-      ]
+      "temp_max": 16
     },
     "2026-12-01": {
       "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 9,
-      "temp_max": 20,
+      "weather": "晴れ　時々　くもり",
+      "pop_max": 10,
+      "temp_min": 11,
+      "temp_max": 19,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 10
         }
       ]
     },
     "2026-12-02": {
-      "weather_code": "101",
+      "weather_code": "110",
       "pop_max": 20,
       "temp_min": 9,
-      "temp_max": 19,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
@@ -400,7 +333,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "201",
       "pop_max": 30,
       "temp_min": 10,
-      "temp_max": 17,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
@@ -428,7 +361,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "101",
       "pop_max": 20,
       "temp_min": 10,
-      "temp_max": 18,
+      "temp_max": 17,
       "hourly": [
         {
           "start_min": 0,
@@ -455,8 +388,8 @@ window.TAXI_APP_DATA = {
     "2026-12-05": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 10,
-      "temp_max": 18,
+      "temp_min": 11,
+      "temp_max": 19,
       "hourly": [
         {
           "start_min": 0,
@@ -477,6 +410,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 40
+        }
+      ]
+    },
+    "2026-12-06": {
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 11,
+      "temp_max": 15,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 50
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 50
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 50
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 50
         }
       ]
     }
