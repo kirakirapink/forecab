@@ -1,178 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-11-29T10:55:09+09:00",
+  "generated_at": "2026-11-30T11:30:46+09:00",
   "region": "tokyo",
   "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + ntj.jac.go.jp + t-i-forum.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-11-29",
-      "name": "第17回国際抗老化再生医療学会学術大会",
-      "venue": "東京国際フォーラム",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 3000,
-      "audience": "business",
-      "notes": "学会・展示会・カンファレンス想定。10-17時開催で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-db9b3cba430c"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "COMIC CITY 東京153",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:30",
-      "end": "15:00",
-      "attendance": 28000,
-      "audience": "general",
-      "notes": "西1-4ホール。一般公開。来場者はホール数からの概算（4ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-21a6ccc21e36"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "ピーター・グライムズ",
-      "venue": "新国立劇場（オペラパレス）",
-      "category": "theater",
-      "start": "14:00",
-      "end": "17:30",
-      "attendance": 1541,
-      "audience": "senior_wealthy",
-      "notes": "ジャンル: opera。会場キャパ約1814席。終演時刻は210分想定。",
-      "source": "nntt.jac.go.jp",
-      "id": "tokyo-5ba83ba522d2"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "DANCE to the Future 2026",
-      "venue": "新国立劇場（中劇場）",
-      "category": "theater",
-      "start": "14:00",
-      "end": "16:00",
-      "attendance": 858,
-      "audience": "general",
-      "notes": "ジャンル: dance。会場キャパ約1010席。終演時刻は120分想定。",
-      "source": "nntt.jac.go.jp",
-      "id": "tokyo-cb9d5df02e44"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "ハムレット、冬の旅",
-      "venue": "新国立劇場（小劇場）",
-      "category": "theater",
-      "start": "14:00",
-      "end": "16:30",
-      "attendance": 397,
-      "audience": "general",
-      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
-      "source": "nntt.jac.go.jp",
-      "id": "tokyo-e53339ff4b36"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "星組『RRR × TAKA”R”AZUKA ～√Rama～（アールアールアール バイ タカラヅカ ～ルートラーマ～）』",
-      "venue": "東京宝塚劇場",
-      "category": "theater",
-      "start": "15:30",
-      "end": "18:30",
-      "attendance": 2000,
-      "audience": "senior_wealthy",
-      "notes": "土日は11時回あり。月曜は標準休演日として除外",
-      "source": "kageki.hankyu.co.jp/revue",
-      "id": "tokyo-4be3fb47fb03"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "宇都宮隆 出演者：宇都宮隆 / 野村義男 / 松尾和博 / nishi-ken LIVE UTSU BAR TOUR 2026 「それゆけ歌酔曲!!」",
-      "venue": "Zepp DiverCity",
-      "category": "concert",
-      "start": "17:00",
-      "end": "19:30",
-      "attendance": 2400,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-0340283019e7"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "UNCHAIN UNCHAIN presents 30th Anniv. \"Another departure from Zepp Shinjuku\"",
-      "venue": "Zepp Shinjuku",
-      "category": "concert",
-      "start": "17:00",
-      "end": "19:30",
-      "attendance": 1500,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-fd41dff65994"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "GLAY",
-      "venue": "有明アリーナ",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 12000,
-      "audience": "general",
-      "notes": "開演時刻は一覧に未掲載のため18:00と仮置き。公演サイトで要確認",
-      "source": "ariake-arena.tokyo",
-      "id": "tokyo-adf6c2b2f61d"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "東レ100周年企画展 WONDER!?展",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-51b6301b41c1"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-32bf120b6475"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "NOA DANCE IMPACT 2026",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-e2612a281dca"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "薬師丸ひろ子 Concert Tour 2026 〜明日が来る〜",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 4000,
-      "audience": "general",
-      "notes": "コンサート想定。18:30開演で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-32b66de07dd7"
-    },
     {
       "date": "2026-11-30",
       "name": "ハムレット、冬の旅",
@@ -1264,38 +1095,100 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-159547ecb7b2"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "十二月大歌舞伎（第一部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "11:00",
+      "end": "14:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の第一部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-f8c4eafd1113"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "ミノタウロスの皿",
+      "venue": "新国立劇場（小劇場）",
+      "category": "theater",
+      "start": "13:00",
+      "end": "15:30",
+      "attendance": 397,
+      "audience": "general",
+      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
+      "source": "nntt.jac.go.jp",
+      "id": "tokyo-5874b0cf6ef9"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "新国立劇場オペラストゥディオ  「冬のリサイタル 2026 」",
+      "venue": "新国立劇場（中劇場）",
+      "category": "theater",
+      "start": "14:00",
+      "end": "17:30",
+      "attendance": 858,
+      "audience": "senior_wealthy",
+      "notes": "ジャンル: opera。会場キャパ約1010席。終演時刻は210分想定。",
+      "source": "nntt.jac.go.jp",
+      "id": "tokyo-273f6238532b"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "十二月大歌舞伎（第二部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "14:30",
+      "end": "18:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の第二部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-b0bd4649db64"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "星組『RRR × TAKA”R”AZUKA ～√Rama～（アールアールアール バイ タカラヅカ ～ルートラーマ～）』",
+      "venue": "東京宝塚劇場",
+      "category": "theater",
+      "start": "15:30",
+      "end": "18:30",
+      "attendance": 2000,
+      "audience": "senior_wealthy",
+      "notes": "土日は11時回あり。月曜は標準休演日として除外",
+      "source": "kageki.hankyu.co.jp/revue",
+      "id": "tokyo-4fd6774aefb8"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "KAWAII LAB.",
+      "venue": "有明アリーナ",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 12000,
+      "audience": "general",
+      "notes": "開演時刻は一覧に未掲載のため18:00と仮置き。公演サイトで要確認",
+      "source": "ariake-arena.tokyo",
+      "id": "tokyo-7651c14dc028"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "十二月大歌舞伎（第三部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-fdd13ffae869"
     }
   ],
   "weather": {
-    "2026-11-29": {
-      "weather_code": "211",
-      "weather": "くもり　昼過ぎ　から　晴れ",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 15,
-      "temp_max": 15
-    },
     "2026-11-30": {
       "weather_code": "100",
       "weather": "晴れ",
@@ -1322,43 +1215,44 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 5,
-      "temp_max": 16
+      "temp_min": 15,
+      "temp_max": 15
     },
     "2026-12-01": {
       "weather_code": "100",
       "weather": "晴れ",
-      "pop_max": 10,
-      "temp_min": 7,
-      "temp_max": 20,
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 8,
+      "temp_max": 20
     },
     "2026-12-02": {
-      "weather_code": "110",
+      "weather_code": "111",
+      "weather": "晴れ　後　くもり",
       "pop_max": 20,
       "temp_min": 8,
-      "temp_max": 18,
+      "temp_max": 16,
       "hourly": [
         {
           "start_min": 0,
@@ -1413,7 +1307,7 @@ window.TAXI_APP_DATA = {
     "2026-12-04": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 9,
+      "temp_min": 10,
       "temp_max": 17,
       "hourly": [
         {
@@ -1441,8 +1335,8 @@ window.TAXI_APP_DATA = {
     "2026-12-05": {
       "weather_code": "201",
       "pop_max": 30,
-      "temp_min": 9,
-      "temp_max": 19,
+      "temp_min": 8,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
@@ -1470,7 +1364,35 @@ window.TAXI_APP_DATA = {
       "weather_code": "202",
       "pop_max": 50,
       "temp_min": 10,
-      "temp_max": 15,
+      "temp_max": 17,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 50
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 50
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 50
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 50
+        }
+      ]
+    },
+    "2026-12-07": {
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 11,
+      "temp_max": 16,
       "hourly": [
         {
           "start_min": 0,
@@ -1502,7 +1424,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "bigsight",
-      "count": 26
+      "count": 28
     },
     {
       "source": "dome",
@@ -1522,11 +1444,11 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "nntt",
-      "count": 65
+      "count": 64
     },
     {
       "source": "kabukiza",
-      "count": 88
+      "count": 90
     },
     {
       "source": "national_stadium",
@@ -1554,7 +1476,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "forum",
-      "count": 7
+      "count": 2
     }
   ],
   "errors": [
