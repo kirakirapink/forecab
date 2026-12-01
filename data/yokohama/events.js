@@ -1,21 +1,34 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-11-30T11:31:02+09:00",
+  "generated_at": "2026-12-01T18:46:10+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
     {
-      "date": "2026-11-30",
-      "name": "DIR EN GREY DIR EN GREY 30th Anniversary列島激震行脚2026 Nothing XXX Ugly",
+      "date": "2026-12-01",
+      "name": "宮本佳林 ハロプロ研究生（メンバーは後日発表） 宮本佳林 5周年記念LIVE TOUR 2026",
       "venue": "KT Zepp Yokohama",
       "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
+      "start": "18:00",
+      "end": "20:30",
       "attendance": 2100,
       "audience": "youth",
-      "notes": "OPEN 17:45。終了時刻はライブハウス標準の2時間30分で推定",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
-      "id": "yokohama-6206eba35255"
+      "id": "yokohama-e3cf85799b9a"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "カフェイン またいつか",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-9b5caeea2bee"
     },
     {
       "date": "2026-12-02",
@@ -42,6 +55,19 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:30。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "yokohama-arena.co.jp",
       "id": "yokohama-a42b544cfa36"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "特撮がるずリアルピースO-MENZたいり BABY HEROINE PARTY",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-8c7caf0878d8"
     },
     {
       "date": "2026-12-04",
@@ -122,6 +148,71 @@ window.TAXI_APP_DATA = {
       "id": "yokohama-a0a34688de6a"
     },
     {
+      "date": "2026-12-08",
+      "name": "小山慶一郎 CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026（1回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "15:30",
+      "end": "18:00",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 14:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-f30e8781cb85"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "小山慶一郎 CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026（2回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-280f63021b8c"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "小山慶一郎 CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026（1回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "14:30",
+      "end": "17:00",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 13:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-1f87b571789b"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "小山慶一郎 CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026（2回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-58ffe0826fb3"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "JOY-POPS（村越弘明+土屋公平） JOY-POPS LIVE2026 【SLOW BLUES】",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-986e03c369a0"
+    },
+    {
       "date": "2026-12-11",
       "name": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～",
       "venue": "横浜アリーナ",
@@ -162,6 +253,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-13",
+      "name": "向井秀徳・松重豊 FMヨコハマ「深夜の⾳楽⾷堂」10th ANNIVERSARY 向井秀徳×松重豊〜地獄の諸⾏無常〜",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-10cf51974c69"
+    },
+    {
+      "date": "2026-12-13",
       "name": "2026年 最後の単独公演！の1週間前に追加公演 — 優里",
       "venue": "Kアリーナ横浜",
       "category": "concert",
@@ -175,35 +279,6 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-11-30": {
-      "weather_code": "100",
-      "weather": "晴れ",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 16,
-      "temp_max": 16
-    },
     "2026-12-01": {
       "weather_code": "100",
       "weather": "晴れ",
@@ -229,44 +304,43 @@ window.TAXI_APP_DATA = {
           "end_min": 1440,
           "pop": 0
         }
-      ],
-      "temp_min": 12,
-      "temp_max": 20
+      ]
     },
     "2026-12-02": {
       "weather_code": "111",
-      "weather": "晴れ　後　くもり",
-      "pop_max": 20,
-      "temp_min": 10,
-      "temp_max": 16,
+      "weather": "晴れ　昼前　から　くもり",
+      "pop_max": 10,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 10
         }
-      ]
+      ],
+      "temp_min": 10,
+      "temp_max": 17
     },
     "2026-12-03": {
       "weather_code": "201",
+      "weather": "くもり　時々　晴れ",
       "pop_max": 30,
-      "temp_min": 11,
-      "temp_max": 18,
+      "temp_min": 10,
+      "temp_max": 17,
       "hourly": [
         {
           "start_min": 0,
@@ -293,8 +367,8 @@ window.TAXI_APP_DATA = {
     "2026-12-04": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 11,
-      "temp_max": 17,
+      "temp_min": 12,
+      "temp_max": 16,
       "hourly": [
         {
           "start_min": 0,
@@ -319,30 +393,30 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-05": {
-      "weather_code": "200",
-      "pop_max": 40,
+      "weather_code": "201",
+      "pop_max": 30,
       "temp_min": 10,
       "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 30
         }
       ]
     },
@@ -350,7 +424,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "202",
       "pop_max": 50,
       "temp_min": 11,
-      "temp_max": 17,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
@@ -377,8 +451,36 @@ window.TAXI_APP_DATA = {
     "2026-12-07": {
       "weather_code": "202",
       "pop_max": 50,
+      "temp_min": 14,
+      "temp_max": 18,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 50
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 50
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 50
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 50
+        }
+      ]
+    },
+    "2026-12-08": {
+      "weather_code": "202",
+      "pop_max": 50,
       "temp_min": 12,
-      "temp_max": 16,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
@@ -405,20 +507,16 @@ window.TAXI_APP_DATA = {
   },
   "fetch_stats": [
     {
-      "source": "npb",
-      "count": 1
-    },
-    {
       "source": "zepp",
-      "count": 34
+      "count": 20
     },
     {
       "source": "k_arena",
-      "count": 28
+      "count": 14
     },
     {
       "source": "yokohama_arena",
-      "count": 26
+      "count": 16
     }
   ],
   "errors": [

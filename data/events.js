@@ -1,100 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-11-30T11:30:46+09:00",
+  "generated_at": "2026-12-01T18:46:00+09:00",
   "region": "tokyo",
-  "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + ntj.jac.go.jp + t-i-forum.co.jp + zepp.co.jp",
+  "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + ntj.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + t-i-forum.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-11-30",
-      "name": "ハムレット、冬の旅",
-      "venue": "新国立劇場（小劇場）",
-      "category": "theater",
-      "start": "14:00",
-      "end": "16:30",
-      "attendance": 397,
-      "audience": "general",
-      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
-      "source": "nntt.jac.go.jp",
-      "id": "tokyo-81aaba624d05"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "齋藤飛鳥 齋藤飛鳥15周年マガジン‘neighbourhood’発売記念イベント『my hood』（1回目）",
-      "venue": "Zepp Haneda",
-      "category": "concert",
-      "start": "14:30",
-      "end": "17:00",
-      "attendance": 2900,
-      "audience": "youth",
-      "notes": "OPEN 13:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-65ff0ef6435f"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "RAZOR 10th ANNIVERSARY ONEMAN TOUR X - tenth -",
-      "venue": "Zepp Shinjuku",
-      "category": "concert",
-      "start": "17:30",
-      "end": "20:00",
-      "attendance": 1500,
-      "audience": "youth",
-      "notes": "OPEN 16:45。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-e7ae97becfb6"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "中島卓偉 / つばきファクトリー / 中島卓偉×つばきファクトリー 【Support Musician】Guitar.you (Nicori Light Tours / ex.Janne Da Arc)Ba.NAOKI (FANTASISTA / ex.Kagrra,)Drums.SHINGO (the superlative degree / ex.JURASSIC) つばきファクトリー&中島卓偉 激アツ2マンライヴ 〜平⽇でも浮かれたかった〜",
-      "venue": "Zepp DiverCity",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 2400,
-      "audience": "youth",
-      "notes": "OPEN 17:45。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-7992315f98f5"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "齋藤飛鳥 齋藤飛鳥15周年マガジン‘neighbourhood’発売記念イベント『my hood』（2回目）",
-      "venue": "Zepp Haneda",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 2900,
-      "audience": "youth",
-      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-80312dd0b3d0"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-a7922421c8d8"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "舟木一夫コンサート2026 ツアーファイナル",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 4000,
-      "audience": "general",
-      "notes": "コンサート想定。18:30開演で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-eddf672c3e42"
-    },
     {
       "date": "2026-12-01",
       "name": "星組『RRR × TAKA”R”AZUKA ～√Rama～（アールアールアール バイ タカラヅカ ～ルートラーマ～）』",
@@ -107,6 +16,71 @@ window.TAXI_APP_DATA = {
       "notes": "土日は11時回あり。月曜は標準休演日として除外",
       "source": "kageki.hankyu.co.jp/revue",
       "id": "tokyo-72c691b40597"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "泉水 / 新井椎夏 / まい / ももな / 板橋加奈 / ありか / NANA / 白石なこ / 桃瀬める / 渡辺陽菜 / 彩芽まりん / 加藤真凛 / ゆきるん / LEO / RURU / 夢見ゆあ / みにたん / 月海りの / もちみるく / 雪平菜奈 / ちゅんぴ / 山田花子 / といばぶ / ゆいぴ / つしまにゃんこ大先生 / ほのかだぴょーん!! / さくらばニャンコ / ゆな / あす / ろあ / なないろパンダちゃん。 / BLUE REGRET。 / 新井椎夏プロデュース 新アイドルグループ / 琴羽 / あいさ Flower Moment 2026",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "17:30",
+      "end": "20:00",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 16:45。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-971bf522acf9"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-20e5728c7b73"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "moonriders LIVE 2026",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-87a9b1a5b2bf"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "月詠み 月詠み 東名阪ツアー「Life of Lies」2026",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-f1e74cb36bb0"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "人間椅子 還暦記念ツアー『猟奇覚醒』",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-06298f22b1e2"
     },
     {
       "date": "2026-12-02",
@@ -214,6 +188,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-02",
+      "name": "Royz Royz ONEMAN TOUR 「BEYOND THE DREAM」",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-9488a1bf92bf"
+    },
+    {
+      "date": "2026-12-02",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -224,6 +211,58 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-fde7ad6201f8"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-ff60c298d869"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "南こうせつコンサートツアー2026〜君と僕のうた〜",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-8acd68ccb489"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "森雪之丞50thAnniversary Musical Concert『物語を歌う言葉たち』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-71dec75d1810"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Fcukers Fcukers JAPAN TOUR 2026",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "19:30",
+      "end": "22:00",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 18:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-de6eb9aa58d2"
     },
     {
       "date": "2026-12-03",
@@ -318,6 +357,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-03",
+      "name": "カリード Khalid: It’s Always Summer Somewhere Tour",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-e37d64964f66"
+    },
+    {
+      "date": "2026-12-03",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -328,6 +380,71 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-cca8dbf6cd49"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-27d973b8d757"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "indigo la End ONEMAN TOUR 2026 「紫にて」",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-7016b9dc89e3"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "lilbesh ramko Ramko Helvetica",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-8a346e9ff40c"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "go!go!vanillas ／ Lucky Kilimanjaro ／ muque ／ OA：CheChe Orange Station Live 2026",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-fd8f4e948a5e"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "EMNW / Novel Core EMNW To KAMASU \"LOVING TO GET US BY\" TOUR 2026",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 18:15。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-7611986ebf18"
     },
     {
       "date": "2026-12-04",
@@ -422,6 +539,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-04",
+      "name": "こたけ正義感 弁論2026",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-cafd31eb805d"
+    },
+    {
+      "date": "2026-12-04",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -432,6 +562,58 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-413ee3326b30"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Laughing Hick Laughing Hick ONEMAN TOUR 2026 “DIAMOND LILY”",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-21787b34f72e"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "天空のシラバス 天空のシラバス 6thワンマンライブ ～ 天空の大忘年会 ～",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 16:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-1723d127b3bd"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "CROSSOVER JAPAN 2026 supported by BLUE NOTE TOKYO",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-60f00edc05fc"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "ねぐせ。 ねぐせ。ワンマンツアー2026 「君を強く抱きしめたいんだ！」",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-41d2a3b77544"
     },
     {
       "date": "2026-12-05",
@@ -513,6 +695,45 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-05",
+      "name": "I Don't Like Mondays. FRIDAY MOOD JAPAN TOUR 2026",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-c3c253aad769"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "ねぐせ。 ねぐせ。ワンマンツアー2026 「君を強く抱きしめたいんだ！」",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-686c76fd321e"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Azavana Azavana 2026年ワンマンツアー「千と鳴り響く旋律」",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-fbdff97b451e"
+    },
+    {
+      "date": "2026-12-05",
       "name": "マカロニえんぴつ",
       "venue": "有明アリーナ",
       "category": "concert",
@@ -526,6 +747,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-05",
+      "name": "なとり なとり ONE-MAN LIVE TOUR「行進」",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-60a486a68efa"
+    },
+    {
+      "date": "2026-12-05",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -536,6 +770,45 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-856c7cd9dc80"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "YOON SAN-HA Winter Special Live 2026 in TOKYO「冬、君と――」",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-dde21ad4298d"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "ヒューマンライツ・フェスタ東京2026",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "youth",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-00d0193ab034"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "第66回全国矯正展（全国刑務所作業製品展示即売会）",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-504d9d8e7ed5"
     },
     {
       "date": "2026-12-06",
@@ -604,6 +877,32 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-06",
+      "name": "神はサイコロを振らない 神はサイコロを振らない Zepp Tour 2026 \"View From The Soyuz\"",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-fab73081a014"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "ドミコ / GUEST：Hedigan's DOMICO TWOMAN TOUR 2026",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-df0bfded749f"
+    },
+    {
+      "date": "2026-12-06",
       "name": "マカロニえんぴつ",
       "venue": "有明アリーナ",
       "category": "concert",
@@ -617,6 +916,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-06",
+      "name": "なとり なとり ONE-MAN LIVE TOUR「行進」",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-ba0fae066e15"
+    },
+    {
+      "date": "2026-12-06",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -627,6 +939,58 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-958ecbf3c8d9"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "ヒューマンライツ・フェスタ東京2026",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "youth",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-94eb2cd2d189"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "第66回全国矯正展（全国刑務所作業製品展示即売会）",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-599cc22b0312"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "～Duo 20th Anniversary～ 上原ひろみ × 熊谷和徳 JAPAN TOUR 2026",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-02db12ae132c"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "フラウンホーファーシンポジウム in 東京",
+      "venue": "東京国際フォーラム",
+      "category": "exhibition",
+      "start": "10:00",
+      "end": "17:00",
+      "attendance": 3000,
+      "audience": "business",
+      "notes": "学会・展示会・カンファレンス想定。10-17時開催で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-704a7ea9332f"
     },
     {
       "date": "2026-12-07",
@@ -668,6 +1032,45 @@ window.TAXI_APP_DATA = {
       "id": "tokyo-e65173a0dac2"
     },
     {
+      "date": "2026-12-07",
+      "name": "さらば！悪役会議室",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-589aa45ef842"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "BARBEE BOYS 4PEACE BB4P SHOW 2",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-275fd88895d0"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "ぁみ（怪談家／怪凰）第二弾出演者：島田秀平/響洋平/伊山亮吉/松原タニシ第三弾出演者：ちゃんもも◎（バンドじゃないもん！MAXX NAKAYOSHI）/山内あいな（SIRENT SILENT）/秋澤和貴（Saucy Dog） 渋谷怪談夜会 第十三夜",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-3a74a62847ce"
+    },
+    {
       "date": "2026-12-08",
       "name": "2026“よい仕事おこし”フェア",
       "venue": "東京ビッグサイト",
@@ -679,6 +1082,19 @@ window.TAXI_APP_DATA = {
       "notes": "南3・4ホール。商談展（業界関係者中心）。来場者はホール数からの概算（2ホール）",
       "source": "bigsight.jp",
       "id": "tokyo-9eabd00d13a5"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "フラウンホーファーシンポジウム in 東京",
+      "venue": "東京国際フォーラム",
+      "category": "exhibition",
+      "start": "10:00",
+      "end": "17:00",
+      "attendance": 3000,
+      "audience": "business",
+      "notes": "学会・展示会・カンファレンス想定。10-17時開催で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-0a3640f1144f"
     },
     {
       "date": "2026-12-08",
@@ -734,6 +1150,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-08",
+      "name": "CANDY TUNE CANDY TUNE JAPAN TOUR 2026 – AUTUMN – CANDY CIRCUS",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-8efb50dd2c9c"
+    },
+    {
+      "date": "2026-12-08",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -744,6 +1173,45 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-cbc971ffd820"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "EXILE TAKAHIRO BIRTHDAY & CHRISTMAS LIVE 2026 \"Knit\"",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-14dbf2d9cc6f"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "luv oneman tour 2026 \"by\"",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-abb2179dd8ad"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "長岡亮介 B:NEWLY, D:ryo takahash MOKKEI",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-87cceab688fa"
     },
     {
       "date": "2026-12-09",
@@ -785,6 +1253,71 @@ window.TAXI_APP_DATA = {
       "id": "tokyo-1715eee5f55d"
     },
     {
+      "date": "2026-12-09",
+      "name": "CANDY TUNE CANDY TUNE JAPAN TOUR 2026 – AUTUMN – CANDY CIRCUS",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-0ce8535e588c"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "日本における電化、ヒートポンプ普及の課題と可能性： COP31と世界の電化政策を踏まえて",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-3347fd287759"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "警視庁音楽隊 グランドコンサート2026",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-a0e5f866bb29"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "U&pia 4th ワンマンライブ-Garden of Eden-",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-2766dfa774a4"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "syrup16g syrup16g Tour 2026 “Canon Feel”",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-98acd5e98db1"
+    },
+    {
       "date": "2026-12-10",
       "name": "SEMICON Japan 2026",
       "venue": "東京ビッグサイト",
@@ -796,6 +1329,19 @@ window.TAXI_APP_DATA = {
       "notes": "東1-3・7・8ホール、西1-4ホール。商談展（業界関係者中心）。来場者はホール数からの概算（9ホール）",
       "source": "bigsight.jp",
       "id": "tokyo-88300a453623"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "BEYOND OH! FORUM 未来野球会議",
+      "venue": "東京国際フォーラム",
+      "category": "exhibition",
+      "start": "10:00",
+      "end": "17:00",
+      "attendance": 3000,
+      "audience": "business",
+      "notes": "学会・展示会・カンファレンス想定。10-17時開催で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-485ab730bf7f"
     },
     {
       "date": "2026-12-10",
@@ -877,6 +1423,45 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-10",
+      "name": "FKJ: Tyber Tour",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-40c35fa8e4f5"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "虹のコンキスタドール 虹のコンキスタドール ONE-MAN LIVE 「DIVER de FEVER!? 〜夢⾒⼼地♡カーニバル〜」",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-167572315422"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "森山直太朗 森山直太朗 2026 TOUR ～Zepp de Rollin' DOSA～",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-c41367dc3415"
+    },
+    {
+      "date": "2026-12-10",
       "name": "ミノタウロスの皿",
       "venue": "新国立劇場（小劇場）",
       "category": "theater",
@@ -887,6 +1472,19 @@ window.TAXI_APP_DATA = {
       "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
       "source": "nntt.jac.go.jp",
       "id": "tokyo-4337db2a51de"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Liza Liza Live 2026 \"Find Me Out\"",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "19:30",
+      "end": "22:00",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 18:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-12f233caf4da"
     },
     {
       "date": "2026-12-11",
@@ -942,6 +1540,32 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-11",
+      "name": "lecca【ゲスト】RYO the SKYWALKER lecca Live Tour 2026 \"Lovers&Dreamers\"",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-ca7bc7650fd9"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Private",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: 会議・式典・セミナー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-68f80dee1bfa"
+    },
+    {
+      "date": "2026-12-11",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -955,6 +1579,45 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-11",
+      "name": "Char 50th Anniversary 伝説の響演 Char × ゴダイゴ × Tribute to スペクトラム Special Guest︓ラリー・カー",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-779838d3acee"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "音田雅則 ⾳⽥雅則 One Man Tour 2026 “Hiraeth”",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-396cbc8b694b"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "バックドロップシンデレラ 20周年のワンマンウンザを踊るツアー",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 18:15。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-e0370e6ca6ef"
+    },
+    {
+      "date": "2026-12-11",
       "name": "ミノタウロスの皿",
       "venue": "新国立劇場（小劇場）",
       "category": "theater",
@@ -965,6 +1628,19 @@ window.TAXI_APP_DATA = {
       "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
       "source": "nntt.jac.go.jp",
       "id": "tokyo-dc5212bca82c"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "大江戸骨董市",
+      "venue": "東京国際フォーラム",
+      "category": "festival",
+      "start": "09:00",
+      "end": "16:00",
+      "attendance": 5000,
+      "audience": "general",
+      "notes": "催事想定。日中開催で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-8bda5a1d924e"
     },
     {
       "date": "2026-12-12",
@@ -1072,6 +1748,45 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-12",
+      "name": "出演者：ハロプロ研修生 ゲスト：ロージークロニクル MC：中島早貴 Hello! Project 研修生発表会 2026 12月 ～光星～",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "15:45",
+      "end": "18:15",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 15:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-8991df66d785"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "レトロリロン レトロリロン Zepp Tour 2026「アブノーマルライフハック」",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "17:30",
+      "end": "20:00",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 16:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-08becc5a0a65"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "花冷え 花冷え。JAPAN 2MAN TOUR 2026",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-fb20e04552f9"
+    },
+    {
+      "date": "2026-12-12",
       "name": "KAWAII LAB.",
       "venue": "有明アリーナ",
       "category": "concert",
@@ -1095,6 +1810,32 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-159547ecb7b2"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "出演者：ロージークロニクル ゲスト：ハロプロ研修生 ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 17:45。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-440148ec9745"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Mai Kuraki Live Project 2026 ハレルヤ〜Circle of JOY!!〜",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-adaee4eac1de"
     },
     {
       "date": "2026-12-13",
@@ -1163,6 +1904,45 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-13",
+      "name": "XP!A うと生誕祭2026【XP!A】",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "16:30",
+      "end": "19:00",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 15:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-32389e74d6fb"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "jo0ji jo0ji one-man tour 2026 「いかり」",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-9ca5851228bb"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "H//PE PRINCESS 2026 H//PE Princess Fancon Tour「H//PY NEW YEAR」",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-afc63fac12e2"
+    },
+    {
+      "date": "2026-12-13",
       "name": "KAWAII LAB.",
       "venue": "有明アリーナ",
       "category": "concert",
@@ -1186,38 +1966,100 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-fdd13ffae869"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "ONE N' ONLY Merry XmaSWAG 2026 〜メガホリ〜",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-03456ff40981"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "FORUM8 presents YUMI MATSUTOYA THE WORMHOLE TOUR 2025-26",
+      "venue": "東京国際フォーラム",
+      "category": "exhibition",
+      "start": "10:00",
+      "end": "17:00",
+      "attendance": 3000,
+      "audience": "business",
+      "notes": "学会・展示会・カンファレンス想定。10-17時開催で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-6aab9e5b5e7d"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "十二月大歌舞伎（第一部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "11:00",
+      "end": "14:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の第一部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-ffe01b8d49b1"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "ミノタウロスの皿",
+      "venue": "新国立劇場（小劇場）",
+      "category": "theater",
+      "start": "14:00",
+      "end": "16:30",
+      "attendance": 397,
+      "audience": "general",
+      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
+      "source": "nntt.jac.go.jp",
+      "id": "tokyo-0096036ad0b7"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "十二月大歌舞伎（第二部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "14:30",
+      "end": "18:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の第二部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-bbc68a1cf0ce"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "MORE STAR MORE STAR 1st ANNIVERSARY LIVE",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-f30696d68214"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "十二月大歌舞伎（第三部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-f0b06c5f3e66"
     }
   ],
   "weather": {
-    "2026-11-30": {
-      "weather_code": "100",
-      "weather": "晴れ",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 15,
-      "temp_max": 15
-    },
     "2026-12-01": {
       "weather_code": "100",
       "weather": "晴れ",
@@ -1243,71 +2085,70 @@ window.TAXI_APP_DATA = {
           "end_min": 1440,
           "pop": 0
         }
-      ],
-      "temp_min": 8,
-      "temp_max": 20
+      ]
     },
     "2026-12-02": {
       "weather_code": "111",
-      "weather": "晴れ　後　くもり",
+      "weather": "晴れ　昼前　から　くもり",
       "pop_max": 20,
-      "temp_min": 8,
-      "temp_max": 16,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 20
         }
-      ]
+      ],
+      "temp_min": 8,
+      "temp_max": 17
     },
     "2026-12-03": {
       "weather_code": "201",
-      "pop_max": 30,
+      "weather": "くもり　時々　晴れ",
+      "pop_max": 20,
       "temp_min": 9,
-      "temp_max": 18,
+      "temp_max": 19,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 20
         }
       ]
     },
     "2026-12-04": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 10,
+      "temp_min": 11,
       "temp_max": 17,
       "hourly": [
         {
@@ -1363,7 +2204,7 @@ window.TAXI_APP_DATA = {
     "2026-12-06": {
       "weather_code": "202",
       "pop_max": 50,
-      "temp_min": 10,
+      "temp_min": 9,
       "temp_max": 17,
       "hourly": [
         {
@@ -1391,8 +2232,36 @@ window.TAXI_APP_DATA = {
     "2026-12-07": {
       "weather_code": "202",
       "pop_max": 50,
-      "temp_min": 11,
-      "temp_max": 16,
+      "temp_min": 13,
+      "temp_max": 18,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 50
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 50
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 50
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 50
+        }
+      ]
+    },
+    "2026-12-08": {
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 12,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
@@ -1419,10 +2288,6 @@ window.TAXI_APP_DATA = {
   },
   "fetch_stats": [
     {
-      "source": "npb",
-      "count": 0
-    },
-    {
       "source": "bigsight",
       "count": 28
     },
@@ -1432,23 +2297,23 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "ariake",
-      "count": 24
+      "count": 18
     },
     {
       "source": "zepp",
-      "count": 78
+      "count": 71
     },
     {
       "source": "garden_theater",
-      "count": 0
+      "count": 15
     },
     {
       "source": "nntt",
-      "count": 64
+      "count": 65
     },
     {
       "source": "kabukiza",
-      "count": 90
+      "count": 92
     },
     {
       "source": "national_stadium",
@@ -1476,7 +2341,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "forum",
-      "count": 2
+      "count": 30
     }
   ],
   "errors": [

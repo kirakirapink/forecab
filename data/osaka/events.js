@@ -1,22 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-11-30T11:31:17+09:00",
+  "generated_at": "2026-12-01T18:46:22+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-11-30",
-      "name": "#らぶしっく #Luvless #Lab♡Sync Zepp TOUR 2026【CHU♡華パラダイス】",
-      "venue": "Zepp Namba",
-      "category": "concert",
-      "start": "17:00",
-      "end": "19:30",
-      "attendance": 2500,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-d3c756403566"
-    },
     {
       "date": "2026-12-01",
       "name": "UVERworld",
@@ -57,6 +44,84 @@ window.TAXI_APP_DATA = {
       "id": "osaka-c3a4b1b9715d"
     },
     {
+      "date": "2026-12-02",
+      "name": "TWO DOOR CINEMA CLUB TWO DOOR CINEMA CLUB 15th ANNIVERSARY TOUR",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-aa3505ca27ea"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "JOY-POPS（村越弘明+土屋公平） JOY-POPS LIVE2026 【SLOW BLUES】",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-578653751a9c"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "sumika sumika Live Tour 2026 『Flügel Letter』",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-6a3e688e4949"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "森山直太朗 Zepp de Rolling DOSA 〜すべからく愛々〜",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-d54c19b522a4"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Evanescence エヴァネッセンス待望のヘッドラインツアーが決定！",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-c7aae89f8b09"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "出演者：ハロプロ研修生 ゲスト：ロージークロニクル MC：中島早貴 Hello! Project 研修生発表会 2026 12月 ～光星～",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "15:30",
+      "end": "18:00",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 14:45。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-9db3c9271ad7"
+    },
+    {
       "date": "2026-12-05",
       "name": "EXILE EXILE 25th ANNIVERSARY BEST LIVE ～LDH PERFECT YEAR 2026～",
       "venue": "京セラドーム大阪",
@@ -68,6 +133,32 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-ca81924dba91"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "あほの坂田。、志麻 【速報】しまさかでバースデーイベントやるってよwww >>10th anniversary 〜Present For You出",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "16:30",
+      "end": "19:00",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 15:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-369167a14f66"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "出演者：ロージークロニクル ゲスト：ハロプロ研修生 ロージークロニクル ライブツアー2026BOOKMARK－FROST & FLAME",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "18:15",
+      "end": "20:45",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-6a2ecd65657f"
     },
     {
       "date": "2026-12-06",
@@ -94,6 +185,32 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-5cba3f02e81d"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "しるこ from Bin Troll siruko Fan Meeting Tour 2026 〜みんなでしるこの部屋〜",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-49e24265b77e"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "￥ellow Bucks ¥ellow Bucks Zepp Tour 2026",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-194905cf59bd"
     },
     {
       "date": "2026-12-07",
@@ -123,6 +240,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-10",
+      "name": "川上洋平 Yoohei Kawakami TOUR #room665",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-8996b35c36fa"
+    },
+    {
+      "date": "2026-12-10",
       "name": "藤井風 Fujii Kaze Prema World Tour",
       "venue": "京セラドーム大阪",
       "category": "concert",
@@ -133,6 +263,84 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-15631207aa78"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（1回目）",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "13:00",
+      "end": "16:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-38f63146932c"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "VELLE.J VELLE.J ONE-MAN LIVE 2026 VICTORUM @ Zepp Namba",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-13a07ad8f31f"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（2回目）",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-7894ff23b994"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "川上洋平 Yoohei Kawakami TOUR #room665",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-00ec819b402c"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "アドミゲスハン（あどみん）伊勢えびす（えびす）小峯れい（FOXRABBIT）立花乱歩（おらんじ〜な）橘かげまる（影。／かげまる）ノビーラング（ノビー）陽影空（空衣御侍）ボイラ テンガリン（BOIRA）三階堂キミトス（キミトス）ルーファス・ウィルキンズ（梵人）脇逢魔（わきを）音声出演：アルタ スカイブルー（アトラ）台本・舞台監督：空衣御侍・アトラ STGR METROPOLIS -OSAKA-（1回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "14:00",
+      "end": "16:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 13:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-09918824f6f5"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "DUMBBLLHERO DUMBBELL HERO 2026 LIVE",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "14:30",
+      "end": "17:00",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-f5309fc8fcab"
     },
     {
       "date": "2026-12-12",
@@ -148,6 +356,32 @@ window.TAXI_APP_DATA = {
       "id": "osaka-ed9b5cb4fd62"
     },
     {
+      "date": "2026-12-12",
+      "name": "アドミゲスハン（あどみん）伊勢えびす（えびす）小峯れい（FOXRABBIT）立花乱歩（おらんじ〜な）橘かげまる（影。／かげまる）ノビーラング（ノビー）陽影空（空衣御侍）ボイラ テンガリン（BOIRA）三階堂キミトス（キミトス）ルーファス・ウィルキンズ（梵人）脇逢魔（わきを）音声出演：アルタ スカイブルー（アトラ）台本・舞台監督：空衣御侍・アトラ STGR METROPOLIS -OSAKA-（2回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-50d6b4bfdc4d"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "TAGRIGHT TAGRIGHT ZEPP TOUR 2026-2027（1回目）",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "16:30",
+      "end": "19:00",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 15:45。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-4b9c7380188e"
+    },
+    {
       "date": "2026-12-13",
       "name": "藤井風 Fujii Kaze Prema World Tour",
       "venue": "京セラドーム大阪",
@@ -159,10 +393,23 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-6f357c2e5649"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "TAGRIGHT TAGRIGHT ZEPP TOUR 2026-2027（2回目）",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "20:00",
+      "end": "22:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 19:15。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-d9f7f4eb6317"
     }
   ],
   "weather": {
-    "2026-11-30": {
+    "2026-12-01": {
       "weather_code": "100",
       "weather": "晴れ",
       "pop_max": 0,
@@ -187,73 +434,43 @@ window.TAXI_APP_DATA = {
           "end_min": 1440,
           "pop": 0
         }
-      ],
-      "temp_min": 16,
-      "temp_max": 16
-    },
-    "2026-12-01": {
-      "weather_code": "101",
-      "weather": "晴れ　時々　くもり",
-      "pop_max": 10,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 10
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 10
-        }
-      ],
-      "temp_min": 10,
-      "temp_max": 18
+      ]
     },
     "2026-12-02": {
       "weather_code": "101",
-      "weather": "晴れ　時々　くもり",
-      "pop_max": 20,
-      "temp_min": 10,
-      "temp_max": 19,
+      "weather": "晴れ　朝晩　くもり",
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 10,
+      "temp_max": 20
     },
     "2026-12-03": {
-      "weather_code": "214",
+      "weather_code": "212",
+      "weather": "くもり　後　一時　雨",
       "pop_max": 60,
-      "temp_min": 12,
-      "temp_max": 19,
+      "temp_min": 11,
+      "temp_max": 20,
       "hourly": [
         {
           "start_min": 0,
@@ -280,7 +497,7 @@ window.TAXI_APP_DATA = {
     "2026-12-04": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 10,
+      "temp_min": 9,
       "temp_max": 17,
       "hourly": [
         {
@@ -306,30 +523,30 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-05": {
-      "weather_code": "200",
-      "pop_max": 40,
-      "temp_min": 9,
-      "temp_max": 16,
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 8,
+      "temp_max": 18,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 30
         }
       ]
     },
@@ -337,7 +554,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "202",
       "pop_max": 50,
       "temp_min": 14,
-      "temp_max": 18,
+      "temp_max": 20,
       "hourly": [
         {
           "start_min": 0,
@@ -364,8 +581,8 @@ window.TAXI_APP_DATA = {
     "2026-12-07": {
       "weather_code": "202",
       "pop_max": 60,
-      "temp_min": 16,
-      "temp_max": 18,
+      "temp_min": 18,
+      "temp_max": 21,
       "hourly": [
         {
           "start_min": 0,
@@ -388,24 +605,48 @@ window.TAXI_APP_DATA = {
           "pop": 60
         }
       ]
+    },
+    "2026-12-08": {
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 13,
+      "temp_max": 19,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 50
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 50
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 50
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 50
+        }
+      ]
     }
   },
   "fetch_stats": [
     {
-      "source": "npb",
-      "count": 0
-    },
-    {
       "source": "zepp",
-      "count": 40
+      "count": 44
     },
     {
       "source": "kyocera_dome",
-      "count": 18
+      "count": 11
     },
     {
       "source": "osaka_johall",
-      "count": 5
+      "count": 7
     }
   ],
   "errors": [
