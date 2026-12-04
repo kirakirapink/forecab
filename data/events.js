@@ -1,6 +1,6 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-04T05:54:52+09:00",
+  "generated_at": "2026-12-04T19:32:56+09:00",
   "region": "tokyo",
   "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + t-i-forum.co.jp + zepp.co.jp",
   "events": [
@@ -770,6 +770,19 @@ window.TAXI_APP_DATA = {
       "notes": "東1-3・7・8ホール、西1-4ホール。商談展（業界関係者中心）。来場者はホール数からの概算（9ホール）",
       "source": "bigsight.jp",
       "id": "tokyo-9dde6388098e"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "VINANSHI/サドマゾ/AXXX1S/BLACK IRIS/.Roach/ENMA/#アクタ/テディアンドロイド/『I'z』/UNiFY/ΣVOL/ALL IN/NEWTREND/GENTLE GUM/Vip＄/LST HOPE/YikeS/First Fl∞r/PARADEMIA/ARTiO/NXON/AOI+Yuuki+Ryoga from GANMI Next GENERATION",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "11:30",
+      "end": "14:00",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 11:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-dc6f1436ac4e"
     },
     {
       "date": "2026-12-09",
@@ -2014,6 +2027,11 @@ window.TAXI_APP_DATA = {
       "pop_max": 0,
       "hourly": [
         {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 0
+        },
+        {
           "start_min": 360,
           "end_min": 720,
           "pop": 0
@@ -2028,9 +2046,7 @@ window.TAXI_APP_DATA = {
           "end_min": 1440,
           "pop": 0
         }
-      ],
-      "temp_min": 15,
-      "temp_max": 16
+      ]
     },
     "2026-12-05": {
       "weather_code": "100",
@@ -2058,11 +2074,12 @@ window.TAXI_APP_DATA = {
           "pop": 10
         }
       ],
-      "temp_min": 6,
+      "temp_min": 7,
       "temp_max": 17
     },
     "2026-12-06": {
       "weather_code": "202",
+      "weather": "くもり　一時　雨",
       "pop_max": 50,
       "temp_min": 9,
       "temp_max": 19,
@@ -2120,8 +2137,8 @@ window.TAXI_APP_DATA = {
     "2026-12-08": {
       "weather_code": "202",
       "pop_max": 50,
-      "temp_min": 12,
-      "temp_max": 19,
+      "temp_min": 11,
+      "temp_max": 16,
       "hourly": [
         {
           "start_min": 0,
@@ -2148,8 +2165,8 @@ window.TAXI_APP_DATA = {
     "2026-12-09": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 10,
-      "temp_max": 16,
+      "temp_min": 9,
+      "temp_max": 14,
       "hourly": [
         {
           "start_min": 0,
@@ -2177,7 +2194,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "202",
       "pop_max": 50,
       "temp_min": 8,
-      "temp_max": 12,
+      "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
@@ -2200,6 +2217,34 @@ window.TAXI_APP_DATA = {
           "pop": 50
         }
       ]
+    },
+    "2026-12-11": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 7,
+      "temp_max": 13,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
+        }
+      ]
     }
   },
   "fetch_stats": [
@@ -2213,15 +2258,15 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "ariake",
-      "count": 18
+      "count": 20
     },
     {
       "source": "zepp",
-      "count": 71
+      "count": 72
     },
     {
       "source": "garden_theater",
-      "count": 17
+      "count": 16
     },
     {
       "source": "nntt",

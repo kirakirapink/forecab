@@ -1,6 +1,6 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-04T05:55:14+09:00",
+  "generated_at": "2026-12-04T19:33:17+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
@@ -441,6 +441,11 @@ window.TAXI_APP_DATA = {
       "pop_max": 0,
       "hourly": [
         {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 0
+        },
+        {
           "start_min": 360,
           "end_min": 720,
           "pop": 0
@@ -455,9 +460,7 @@ window.TAXI_APP_DATA = {
           "end_min": 1440,
           "pop": 0
         }
-      ],
-      "temp_min": 15,
-      "temp_max": 15
+      ]
     },
     "2026-12-05": {
       "weather_code": "100",
@@ -489,66 +492,67 @@ window.TAXI_APP_DATA = {
       "temp_max": 17
     },
     "2026-12-06": {
-      "weather_code": "203",
-      "pop_max": 60,
-      "temp_min": 12,
+      "weather_code": "302",
+      "weather": "雨　時々　くもり",
+      "pop_max": 90,
+      "temp_min": 14,
       "temp_max": 21,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 90
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 60
+          "pop": 90
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 90
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 60
+          "pop": 90
         }
       ]
     },
     "2026-12-07": {
       "weather_code": "203",
-      "pop_max": 60,
-      "temp_min": 17,
+      "pop_max": 70,
+      "temp_min": 16,
       "temp_max": 20,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 70
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 60
+          "pop": 70
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 70
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 60
+          "pop": 70
         }
       ]
     },
     "2026-12-08": {
       "weather_code": "202",
       "pop_max": 60,
-      "temp_min": 15,
-      "temp_max": 21,
+      "temp_min": 13,
+      "temp_max": 20,
       "hourly": [
         {
           "start_min": 0,
@@ -575,8 +579,8 @@ window.TAXI_APP_DATA = {
     "2026-12-09": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 10,
-      "temp_max": 17,
+      "temp_min": 11,
+      "temp_max": 16,
       "hourly": [
         {
           "start_min": 0,
@@ -603,7 +607,7 @@ window.TAXI_APP_DATA = {
     "2026-12-10": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 9,
+      "temp_min": 10,
       "temp_max": 15,
       "hourly": [
         {
@@ -625,6 +629,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 40
+        }
+      ]
+    },
+    "2026-12-11": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 9,
+      "temp_max": 14,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
         }
       ]
     }
