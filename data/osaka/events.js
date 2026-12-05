@@ -1,35 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-04T19:33:17+09:00",
+  "generated_at": "2026-12-05T11:48:31+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-04",
-      "name": "森山直太朗 Zepp de Rolling DOSA 〜すべからく愛々〜",
-      "venue": "Zepp Namba",
-      "category": "concert",
-      "start": "19:00",
-      "end": "21:30",
-      "attendance": 2500,
-      "audience": "youth",
-      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-d54c19b522a4"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "Evanescence エヴァネッセンス待望のヘッドラインツアーが決定！",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "19:00",
-      "end": "21:30",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-c7aae89f8b09"
-    },
     {
       "date": "2026-12-05",
       "name": "出演者：ハロプロ研修生 ゲスト：ロージークロニクル MC：中島早貴 Hello! Project 研修生発表会 2026 12月 ～光星～",
@@ -432,119 +406,106 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "osaka-cf1474c2dc3f"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "ゲスの極み乙女 ゲスの極み乙女 TOUR 2026「おかしなダンス」",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-77c47c9a7e4b"
     }
   ],
   "weather": {
-    "2026-12-04": {
-      "weather_code": "100",
-      "weather": "晴れ",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ]
-    },
     "2026-12-05": {
-      "weather_code": "100",
-      "weather": "晴れ　夜　くもり",
-      "pop_max": 10,
+      "weather_code": "200",
+      "weather": "くもり　昼過ぎ　晴れ　所により　夜遅く　雨",
+      "pop_max": 20,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 0
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 0
+          "pop": 20
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 0
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 20
         }
       ],
-      "temp_min": 9,
+      "temp_min": 17,
       "temp_max": 17
     },
     "2026-12-06": {
       "weather_code": "302",
-      "weather": "雨　時々　くもり",
-      "pop_max": 90,
-      "temp_min": 14,
-      "temp_max": 21,
+      "weather": "雨　時々　くもり　所により　明け方　から　雷　を伴う",
+      "pop_max": 80,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 90
+          "pop": 50
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 90
+          "pop": 80
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 90
+          "pop": 60
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 90
+          "pop": 70
         }
-      ]
+      ],
+      "temp_min": 16,
+      "temp_max": 19
     },
     "2026-12-07": {
       "weather_code": "203",
-      "pop_max": 70,
+      "weather": "くもり　時々　雨",
+      "pop_max": 80,
       "temp_min": 16,
-      "temp_max": 20,
+      "temp_max": 22,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 70
+          "pop": 80
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 70
+          "pop": 80
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 70
+          "pop": 80
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 70
+          "pop": 80
         }
       ]
     },
@@ -552,7 +513,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "202",
       "pop_max": 60,
       "temp_min": 13,
-      "temp_max": 20,
+      "temp_max": 19,
       "hourly": [
         {
           "start_min": 0,
@@ -607,7 +568,7 @@ window.TAXI_APP_DATA = {
     "2026-12-10": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 10,
+      "temp_min": 11,
       "temp_max": 15,
       "hourly": [
         {
@@ -635,8 +596,8 @@ window.TAXI_APP_DATA = {
     "2026-12-11": {
       "weather_code": "201",
       "pop_max": 30,
-      "temp_min": 9,
-      "temp_max": 14,
+      "temp_min": 10,
+      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
@@ -657,6 +618,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 30
+        }
+      ]
+    },
+    "2026-12-12": {
+      "weather_code": "200",
+      "pop_max": 40,
+      "temp_min": 9,
+      "temp_max": 15,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 40
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 40
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 40
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 40
         }
       ]
     }
