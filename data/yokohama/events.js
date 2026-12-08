@@ -1,22 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-07T11:19:39+09:00",
+  "generated_at": "2026-12-08T16:00:49+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-07",
-      "name": "“BAYSIDE STORY” in YOKOHAMA ARENA — MC TYSON　【公演中止】",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 17:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-a0a34688de6a"
-    },
     {
       "date": "2026-12-08",
       "name": "小山慶一郎 CHOI集会 〜ごちそうさま〜全国!? Zeppツアー in クリスマス 2026（1回目）",
@@ -315,12 +302,25 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 16:00。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "k-arena.com",
       "id": "yokohama-cdf925e3a30d"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "UVERworld LIVE “危ない” TOUR 2026 ～TAKUYA∞ 生誕祭～",
+      "venue": "横浜アリーナ",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 17000,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
+      "source": "yokohama-arena.co.jp",
+      "id": "yokohama-3d4537b0ce29"
     }
   ],
   "weather": {
-    "2026-12-07": {
-      "weather_code": "302",
-      "weather": "雨　時々　くもり",
+    "2026-12-08": {
+      "weather_code": "112",
+      "weather": "晴れ　後　くもり　夜遅く　雨",
       "pop_max": 50,
       "hourly": [
         {
@@ -344,18 +344,18 @@ window.TAXI_APP_DATA = {
           "pop": 50
         }
       ],
-      "temp_min": 15,
-      "temp_max": 15
+      "temp_min": 20,
+      "temp_max": 20
     },
-    "2026-12-08": {
+    "2026-12-09": {
       "weather_code": "203",
-      "weather": "くもり　朝晩　雨",
-      "pop_max": 80,
+      "weather": "くもり　時々　雨",
+      "pop_max": 60,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 80
+          "pop": 50
         },
         {
           "start_min": 360,
@@ -365,7 +365,7 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 60
         },
         {
           "start_min": 1080,
@@ -373,71 +373,43 @@ window.TAXI_APP_DATA = {
           "pop": 50
         }
       ],
-      "temp_min": 11,
-      "temp_max": 18
-    },
-    "2026-12-09": {
-      "weather_code": "212",
-      "weather": "くもり　後　一時　雨",
-      "pop_max": 60,
-      "temp_min": 9,
-      "temp_max": 14,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 60
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 60
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 60
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 60
-        }
-      ]
+      "temp_min": 12,
+      "temp_max": 13
     },
     "2026-12-10": {
       "weather_code": "203",
-      "pop_max": 60,
-      "temp_min": 8,
+      "weather": "くもり　時々　雨",
+      "pop_max": 80,
+      "temp_min": 7,
       "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 80
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 60
+          "pop": 80
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 80
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 60
+          "pop": 80
         }
       ]
     },
     "2026-12-11": {
-      "weather_code": "202",
+      "weather_code": "313",
       "pop_max": 50,
-      "temp_min": 7,
-      "temp_max": 12,
+      "temp_min": 6,
+      "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
@@ -462,37 +434,37 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-12": {
-      "weather_code": "200",
-      "pop_max": 40,
-      "temp_min": 9,
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 8,
       "temp_max": 14,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 20
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 20
         }
       ]
     },
     "2026-12-13": {
       "weather_code": "201",
       "pop_max": 30,
-      "temp_min": 7,
+      "temp_min": 8,
       "temp_max": 13,
       "hourly": [
         {
@@ -518,30 +490,58 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-14": {
-      "weather_code": "200",
-      "pop_max": 40,
-      "temp_min": 6,
-      "temp_max": 11,
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 5,
+      "temp_max": 9,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 50
+        }
+      ]
+    },
+    "2026-12-15": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 4,
+      "temp_max": 10,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
         }
       ]
     }
@@ -549,7 +549,7 @@ window.TAXI_APP_DATA = {
   "fetch_stats": [
     {
       "source": "zepp",
-      "count": 22
+      "count": 24
     },
     {
       "source": "k_arena",
