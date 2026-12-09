@@ -1,6 +1,6 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-08T16:01:01+09:00",
+  "generated_at": "2026-12-09T14:22:40+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
@@ -344,6 +344,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-19",
+      "name": "コブクロ",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "16:00",
+      "end": "19:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-e43633777b25"
+    },
+    {
+      "date": "2026-12-19",
       "name": "LE SSERAFIM 2026 LE SSERAFIM TOUR ‘PUREFLOW’ IN KYOCERA DOME OSAKA",
       "venue": "京セラドーム大阪",
       "category": "concert",
@@ -406,41 +419,38 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "osaka-cc396a6c98ac"
+    },
+    {
+      "date": "2026-12-22",
+      "name": "SUPER JUNIOR 83z 2026 SUPER JUNIOR 83zFAN-CON TOUR [1983] IN JAPAN",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-74af16e6baa4"
+    },
+    {
+      "date": "2026-12-22",
+      "name": "MAN WITH A MISSION MAN WITH A MISSION Presents Firestarter Tour 2026",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-3ab01c20a0af"
     }
   ],
   "weather": {
-    "2026-12-08": {
-      "weather_code": "200",
-      "weather": "くもり　所により　夕方　から　雨",
-      "pop_max": 30,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 30
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 30
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 30
-        }
-      ],
-      "temp_min": 23,
-      "temp_max": 23
-    },
     "2026-12-09": {
       "weather_code": "200",
-      "weather": "くもり",
+      "weather": "くもり　所により　夕方　まで　雨",
       "pop_max": 20,
       "hourly": [
         {
@@ -451,7 +461,7 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 20
         },
         {
           "start_min": 720,
@@ -464,25 +474,23 @@ window.TAXI_APP_DATA = {
           "pop": 20
         }
       ],
-      "temp_min": 13,
-      "temp_max": 16
+      "temp_min": 17,
+      "temp_max": 17
     },
     "2026-12-10": {
       "weather_code": "214",
-      "weather": "くもり　後　雨",
-      "pop_max": 50,
-      "temp_min": 10,
-      "temp_max": 14,
+      "weather": "くもり　夕方　から　雨",
+      "pop_max": 60,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 50
+          "pop": 10
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 50
+          "pop": 10
         },
         {
           "start_min": 720,
@@ -492,15 +500,18 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 50
+          "pop": 60
         }
-      ]
+      ],
+      "temp_min": 10,
+      "temp_max": 15
     },
     "2026-12-11": {
       "weather_code": "202",
+      "weather": "くもり　一時　雨",
       "pop_max": 50,
-      "temp_min": 11,
-      "temp_max": 15,
+      "temp_min": 12,
+      "temp_max": 17,
       "hourly": [
         {
           "start_min": 0,
@@ -528,7 +539,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "101",
       "pop_max": 20,
       "temp_min": 9,
-      "temp_max": 16,
+      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
@@ -553,58 +564,58 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-13": {
-      "weather_code": "200",
-      "pop_max": 40,
+      "weather_code": "212",
+      "pop_max": 50,
       "temp_min": 8,
-      "temp_max": 14,
+      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 50
         }
       ]
     },
     "2026-12-14": {
       "weather_code": "202",
-      "pop_max": 50,
-      "temp_min": 6,
-      "temp_max": 11,
+      "pop_max": 70,
+      "temp_min": 7,
+      "temp_max": 14,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 50
+          "pop": 70
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 50
+          "pop": 70
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 50
+          "pop": 70
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 50
+          "pop": 70
         }
       ]
     },
@@ -612,7 +623,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "101",
       "pop_max": 20,
       "temp_min": 5,
-      "temp_max": 12,
+      "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
@@ -633,6 +644,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 20
+        }
+      ]
+    },
+    "2026-12-16": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 5,
+      "temp_max": 12,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
         }
       ]
     }
@@ -648,7 +687,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "osaka_johall",
-      "count": 6
+      "count": 7
     }
   ],
   "errors": [
