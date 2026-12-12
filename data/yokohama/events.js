@@ -1,35 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-11T19:49:04+09:00",
+  "generated_at": "2026-12-12T19:54:50+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-11",
-      "name": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-b10b11dd14d4"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "2026 AND2BLE FAN-CON ＜W!nter inside＞ In Yokohama",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-8d0c70e9aebd"
-    },
     {
       "date": "2026-12-12",
       "name": "2026 AND2BLE FAN-CON ＜W!nter inside＞ In Yokohama",
@@ -341,12 +315,25 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "yokohama-e3e4e32458fb"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "川上洋平 Yoohei Kawakami TOUR #room665",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-ab5b3b95d246"
     }
   ],
   "weather": {
-    "2026-12-11": {
-      "weather_code": "200",
-      "weather": "くもり",
+    "2026-12-12": {
+      "weather_code": "101",
+      "weather": "晴れ　夜のはじめ頃　くもり",
       "pop_max": 10,
       "hourly": [
         {
@@ -371,96 +358,68 @@ window.TAXI_APP_DATA = {
         }
       ]
     },
-    "2026-12-12": {
-      "weather_code": "200",
-      "weather": "くもり　所により　朝　まで　雨",
-      "pop_max": 20,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 20
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 20
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 10
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 10
-        }
-      ],
-      "temp_min": 10,
-      "temp_max": 15
-    },
     "2026-12-13": {
       "weather_code": "212",
-      "weather": "くもり　後　一時　雨",
+      "weather": "くもり　夜遅く　雨",
       "pop_max": 60,
-      "temp_min": 8,
-      "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 60
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 60
         }
-      ]
+      ],
+      "temp_min": 7,
+      "temp_max": 12
     },
     "2026-12-14": {
       "weather_code": "302",
-      "pop_max": 80,
+      "weather": "雨　時々　くもり",
+      "pop_max": 90,
       "temp_min": 7,
       "temp_max": 9,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 80
+          "pop": 90
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 80
+          "pop": 90
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 80
+          "pop": 90
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 80
+          "pop": 90
         }
       ]
     },
     "2026-12-15": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 5,
+      "temp_min": 6,
       "temp_max": 10,
       "hourly": [
         {
@@ -488,7 +447,7 @@ window.TAXI_APP_DATA = {
     "2026-12-16": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 3,
+      "temp_min": 4,
       "temp_max": 11,
       "hourly": [
         {
@@ -515,37 +474,37 @@ window.TAXI_APP_DATA = {
     },
     "2026-12-17": {
       "weather_code": "202",
-      "pop_max": 50,
+      "pop_max": 60,
       "temp_min": 5,
-      "temp_max": 13,
+      "temp_max": 12,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 50
+          "pop": 60
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 50
+          "pop": 60
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 50
+          "pop": 60
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 50
+          "pop": 60
         }
       ]
     },
     "2026-12-18": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 10,
-      "temp_max": 16,
+      "temp_min": 9,
+      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
@@ -566,6 +525,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 40
+        }
+      ]
+    },
+    "2026-12-19": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 8,
+      "temp_max": 13,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
         }
       ]
     }
