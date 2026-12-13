@@ -1,61 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-12T19:55:03+09:00",
+  "generated_at": "2026-12-13T18:00:55+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-12",
-      "name": "アドミゲスハン（あどみん）伊勢えびす（えびす）小峯れい（FOXRABBIT）立花乱歩（おらんじ〜な）橘かげまる（影。／かげまる）ノビーラング（ノビー）陽影空（空衣御侍）ボイラ テンガリン（BOIRA）三階堂キミトス（キミトス）ルーファス・ウィルキンズ（梵人）脇逢魔（わきを）音声出演：アルタ スカイブルー（アトラ）台本・舞台監督：空衣御侍・アトラ STGR METROPOLIS -OSAKA-（1回目）",
-      "venue": "Zepp Namba",
-      "category": "concert",
-      "start": "14:00",
-      "end": "16:30",
-      "attendance": 2500,
-      "audience": "youth",
-      "notes": "OPEN 13:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-09918824f6f5"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "DUMBBLLHERO DUMBBELL HERO 2026 LIVE",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "14:30",
-      "end": "17:00",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-f5309fc8fcab"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "藤井風 Fujii Kaze Prema World Tour",
-      "venue": "京セラドーム大阪",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 45000,
-      "audience": "general",
-      "notes": "終了時刻はドームイベントの標準3時間で推定",
-      "source": "kyoceradome-osaka.jp",
-      "id": "osaka-ed9b5cb4fd62"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "アドミゲスハン（あどみん）伊勢えびす（えびす）小峯れい（FOXRABBIT）立花乱歩（おらんじ〜な）橘かげまる（影。／かげまる）ノビーラング（ノビー）陽影空（空衣御侍）ボイラ テンガリン（BOIRA）三階堂キミトス（キミトス）ルーファス・ウィルキンズ（梵人）脇逢魔（わきを）音声出演：アルタ スカイブルー（アトラ）台本・舞台監督：空衣御侍・アトラ STGR METROPOLIS -OSAKA-（2回目）",
-      "venue": "Zepp Namba",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 2500,
-      "audience": "youth",
-      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-50d6b4bfdc4d"
-    },
     {
       "date": "2026-12-13",
       "name": "TAGRIGHT TAGRIGHT ZEPP TOUR 2026-2027（1回目）",
@@ -395,6 +343,19 @@ window.TAXI_APP_DATA = {
       "id": "osaka-07ae17cd9615"
     },
     {
+      "date": "2026-12-23",
+      "name": "桑田佳祐",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-3d2dcd7c38be"
+    },
+    {
       "date": "2026-12-24",
       "name": "あらき LIVE ARK ODYSSEY",
       "venue": "Zepp Osaka Bayside",
@@ -432,71 +393,105 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "osaka-a9649802b5da"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "天月-あまつき- 天月-あまつき- 新規FC開設記念ツアー『#僕らの居場所』（1回目）",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "13:30",
+      "end": "16:00",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 13:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-d4e8e68dc04d"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "EVNNE EVNNE FAN-CONCERT [ONE TAKE] IN JAPAN（1回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "15:00",
+      "end": "17:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-a2d973c859c7"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Kis-My-Ft2 Kis-My-Ft2 DOME TOUR 2026-2027 fan IS・・・・・・",
+      "venue": "京セラドーム大阪",
+      "category": "concert",
+      "start": "15:00",
+      "end": "18:00",
+      "attendance": 45000,
+      "audience": "general",
+      "notes": "終了時刻はドームイベントの標準3時間で推定",
+      "source": "kyoceradome-osaka.jp",
+      "id": "osaka-d868d19ddb31"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "天月-あまつき- 天月-あまつき- 新規FC開設記念ツアー『#僕らの居場所』（2回目）",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-d5418237e758"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "EVNNE EVNNE FAN-CONCERT [ONE TAKE] IN JAPAN（2回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-77c4131891cc"
     }
   ],
   "weather": {
-    "2026-12-12": {
-      "weather_code": "101",
-      "weather": "晴れ　夜のはじめ頃　くもり",
-      "pop_max": 10,
+    "2026-12-13": {
+      "weather_code": "214",
+      "weather": "くもり　夜　雨",
+      "pop_max": 70,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 70
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 70
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 70
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 70
         }
       ]
-    },
-    "2026-12-13": {
-      "weather_code": "212",
-      "weather": "くもり　夜遅く　雨",
-      "pop_max": 50,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 10
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 10
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 10
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 50
-        }
-      ],
-      "temp_min": 9,
-      "temp_max": 14
     },
     "2026-12-14": {
       "weather_code": "313",
-      "weather": "雨　後　くもり",
+      "weather": "雨　昼前　から　くもり",
       "pop_max": 80,
-      "temp_min": 10,
-      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
@@ -506,22 +501,25 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 80
+          "pop": 60
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 80
+          "pop": 40
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 80
+          "pop": 20
         }
-      ]
+      ],
+      "temp_min": 12,
+      "temp_max": 15
     },
     "2026-12-15": {
-      "weather_code": "101",
+      "weather_code": "201",
+      "weather": "くもり　時々　晴れ",
       "pop_max": 20,
       "temp_min": 7,
       "temp_max": 12,
@@ -551,8 +549,8 @@ window.TAXI_APP_DATA = {
     "2026-12-16": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 6,
-      "temp_max": 13,
+      "temp_min": 5,
+      "temp_max": 12,
       "hourly": [
         {
           "start_min": 0,
@@ -577,37 +575,37 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-17": {
-      "weather_code": "202",
-      "pop_max": 60,
+      "weather_code": "203",
+      "pop_max": 70,
       "temp_min": 9,
-      "temp_max": 13,
+      "temp_max": 16,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 70
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 60
+          "pop": 70
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 70
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 60
+          "pop": 70
         }
       ]
     },
     "2026-12-18": {
       "weather_code": "201",
       "pop_max": 30,
-      "temp_min": 8,
+      "temp_min": 9,
       "temp_max": 15,
       "hourly": [
         {
@@ -633,30 +631,58 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-19": {
-      "weather_code": "201",
-      "pop_max": 30,
-      "temp_min": 7,
-      "temp_max": 14,
+      "weather_code": "200",
+      "pop_max": 40,
+      "temp_min": 8,
+      "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 40
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 40
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 40
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 40
+        }
+      ]
+    },
+    "2026-12-20": {
+      "weather_code": "202",
+      "pop_max": 60,
+      "temp_min": 6,
+      "temp_max": 11,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 60
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 60
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 60
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 60
         }
       ]
     }
@@ -672,7 +698,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "osaka_johall",
-      "count": 5
+      "count": 6
     }
   ],
   "errors": [
