@@ -1,6 +1,6 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-16T00:18:41+09:00",
+  "generated_at": "2026-12-16T18:27:35+09:00",
   "region": "tokyo",
   "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + t-i-forum.co.jp + zepp.co.jp",
   "events": [
@@ -838,6 +838,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-19",
+      "name": "Private",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-d426a8e8ce00"
+    },
+    {
+      "date": "2026-12-19",
       "name": "十二月大歌舞伎（第三部）",
       "venue": "歌舞伎座",
       "category": "theater",
@@ -1069,6 +1082,19 @@ window.TAXI_APP_DATA = {
       "notes": "開演時刻は一覧に未掲載のため18:00と仮置き。公演サイトで要確認",
       "source": "ariake-arena.tokyo",
       "id": "tokyo-5831eca64bb3"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "アイナ・ジ・エンド、XG、STUTS、マカロニえんぴつ、M!LK Spotify ON STAGE Tokyo 2026 10th Anniversary Special",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-c4f827a69cfb"
     },
     {
       "date": "2026-12-20",
@@ -2424,7 +2450,7 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-15": {
+    "2026-12-16": {
       "weather_code": "200",
       "weather": "くもり",
       "pop_max": 10,
@@ -2451,25 +2477,25 @@ window.TAXI_APP_DATA = {
         }
       ]
     },
-    "2026-12-16": {
-      "weather_code": "200",
-      "weather": "くもり",
-      "pop_max": 20,
+    "2026-12-17": {
+      "weather_code": "203",
+      "weather": "くもり　朝　から　昼過ぎ　雨",
+      "pop_max": 80,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 80
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 50
         },
         {
           "start_min": 1080,
@@ -2478,62 +2504,34 @@ window.TAXI_APP_DATA = {
         }
       ],
       "temp_min": 5,
-      "temp_max": 10
-    },
-    "2026-12-17": {
-      "weather_code": "203",
-      "weather": "くもり　時々　雨",
-      "pop_max": 70,
-      "temp_min": 5,
-      "temp_max": 10,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 70
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 70
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 70
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 70
-        }
-      ]
+      "temp_max": 8
     },
     "2026-12-18": {
-      "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 8,
-      "temp_max": 16,
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 10,
+      "temp_min": 6,
+      "temp_max": 17,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 10
         }
       ]
     },
@@ -2566,9 +2564,9 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-20": {
-      "weather_code": "203",
+      "weather_code": "207",
       "pop_max": 60,
-      "temp_min": 6,
+      "temp_min": 5,
       "temp_max": 8,
       "hourly": [
         {
@@ -2594,30 +2592,30 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-21": {
-      "weather_code": "200",
-      "pop_max": 40,
+      "weather_code": "202",
+      "pop_max": 50,
       "temp_min": 4,
-      "temp_max": 10,
+      "temp_max": 8,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 50
         }
       ]
     },
@@ -2648,6 +2646,34 @@ window.TAXI_APP_DATA = {
           "pop": 40
         }
       ]
+    },
+    "2026-12-23": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 4,
+      "temp_max": 12,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
+        }
+      ]
     }
   },
   "fetch_stats": [
@@ -2669,7 +2695,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "garden_theater",
-      "count": 12
+      "count": 13
     },
     {
       "source": "nntt",

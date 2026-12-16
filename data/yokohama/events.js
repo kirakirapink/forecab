@@ -1,6 +1,6 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-16T00:18:51+09:00",
+  "generated_at": "2026-12-16T18:27:46+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
@@ -370,47 +370,20 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-15": {
-      "weather_code": "200",
-      "weather": "くもり　所により　雨",
-      "pop_max": 20,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 20
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 20
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 20
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 20
-        }
-      ]
-    },
     "2026-12-16": {
       "weather_code": "200",
-      "weather": "くもり　所により　昼前　まで　雨",
-      "pop_max": 30,
+      "weather": "くもり",
+      "pop_max": 10,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 10
         },
         {
           "start_min": 720,
@@ -422,64 +395,63 @@ window.TAXI_APP_DATA = {
           "end_min": 1440,
           "pop": 10
         }
-      ],
-      "temp_min": 6,
-      "temp_max": 10
+      ]
     },
     "2026-12-17": {
       "weather_code": "203",
-      "weather": "くもり　時々　雨",
-      "pop_max": 80,
-      "temp_min": 6,
-      "temp_max": 11,
+      "weather": "くもり　朝　から　昼過ぎ　雨",
+      "pop_max": 90,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 80
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 80
+          "pop": 90
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 80
+          "pop": 60
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 80
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 5,
+      "temp_max": 8
     },
     "2026-12-18": {
-      "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 9,
-      "temp_max": 16,
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 0,
+      "temp_min": 8,
+      "temp_max": 17,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 0
         }
       ]
     },
@@ -487,7 +459,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "200",
       "pop_max": 40,
       "temp_min": 8,
-      "temp_max": 13,
+      "temp_max": 14,
       "hourly": [
         {
           "start_min": 0,
@@ -514,7 +486,7 @@ window.TAXI_APP_DATA = {
     "2026-12-20": {
       "weather_code": "203",
       "pop_max": 60,
-      "temp_min": 6,
+      "temp_min": 5,
       "temp_max": 9,
       "hourly": [
         {
@@ -540,10 +512,38 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-21": {
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 4,
+      "temp_max": 8,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 50
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 50
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 50
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 50
+        }
+      ]
+    },
+    "2026-12-22": {
       "weather_code": "200",
       "pop_max": 40,
       "temp_min": 5,
-      "temp_max": 10,
+      "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
@@ -567,31 +567,31 @@ window.TAXI_APP_DATA = {
         }
       ]
     },
-    "2026-12-22": {
-      "weather_code": "200",
-      "pop_max": 40,
+    "2026-12-23": {
+      "weather_code": "201",
+      "pop_max": 30,
       "temp_min": 5,
       "temp_max": 12,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 30
         }
       ]
     }
