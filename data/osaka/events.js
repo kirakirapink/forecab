@@ -1,61 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-16T18:27:59+09:00",
+  "generated_at": "2026-12-17T10:44:22+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-16",
-      "name": "小山慶一郎 CHOI集会 〜ごちそうさま〜 全国!? Zeppツアー in クリスマス 2026（1回目）",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "13:30",
-      "end": "16:00",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 12:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-38bb5dd8eb59"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "小山慶一郎 CHOI集会 〜ごちそうさま〜 全国!? Zeppツアー in クリスマス 2026（2回目）",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "17:00",
-      "end": "19:30",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-a82aac3c4de1"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "ちゃんみな CHANMINA New Album「LEGEND」Release Party",
-      "venue": "Zepp Namba",
-      "category": "concert",
-      "start": "18:00",
-      "end": "20:30",
-      "attendance": 2500,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-2442903f60b2"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "L'Arc-en-Ciel",
-      "venue": "大阪城ホール",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 16000,
-      "audience": "general",
-      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
-      "source": "osaka-johall.com",
-      "id": "osaka-493b886fb325"
-    },
     {
       "date": "2026-12-17",
       "name": "L'Arc-en-Ciel",
@@ -408,6 +356,19 @@ window.TAXI_APP_DATA = {
       "id": "osaka-77c4131891cc"
     },
     {
+      "date": "2026-12-27",
+      "name": "布袋 寅泰",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-dd0dc4679539"
+    },
+    {
       "date": "2026-12-28",
       "name": "さとみ SATOMI UTATTEMITA TOUR 10th",
       "venue": "Zepp Namba",
@@ -445,46 +406,40 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "osaka-aca47a522124"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "RED SPIDER RED SPIDER 47都道府県60カ所ワンマンツアー2026 “FINAL”",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "16:00",
+      "end": "18:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 15:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-73208a83bc73"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Litty / MIKADO / Watson / YELLASOMA / Yvng PatraOpening act：Glamour Dalie THE LIVE 2026",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "17:30",
+      "end": "20:00",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 16:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-43f3c57d12f8"
     }
   ],
   "weather": {
-    "2026-12-16": {
-      "weather_code": "200",
-      "weather": "くもり　所により　夜遅く　雨",
-      "pop_max": 30,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 30
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 30
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 30
-        }
-      ]
-    },
     "2026-12-17": {
       "weather_code": "313",
       "weather": "雨　昼過ぎ　から　くもり",
       "pop_max": 80,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 60
-        },
         {
           "start_min": 360,
           "end_min": 720,
@@ -501,37 +456,37 @@ window.TAXI_APP_DATA = {
           "pop": 10
         }
       ],
-      "temp_min": 10,
+      "temp_min": 16,
       "temp_max": 16
     },
     "2026-12-18": {
-      "weather_code": "101",
-      "weather": "晴れ　時々　くもり",
-      "pop_max": 10,
-      "temp_min": 10,
-      "temp_max": 16,
+      "weather_code": "100",
+      "weather": "晴れ　夜　くもり",
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 9,
+      "temp_max": 15
     },
     "2026-12-19": {
       "weather_code": "202",

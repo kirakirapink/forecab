@@ -1,243 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-16T18:27:35+09:00",
+  "generated_at": "2026-12-17T10:43:57+09:00",
   "region": "tokyo",
   "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + t-i-forum.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-16",
-      "name": "東京ケアウィーク’26 ほか6展（合同開催）",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "09:30",
-      "end": "17:00",
-      "attendance": 21000,
-      "audience": "business",
-      "notes": "東1-3ホール。商談展（業界関係者中心）。来場者はホール数からの概算（3ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-8957fb262752"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "Eight EXPO 2026 冬 ほか6展（合同開催）",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "18:00",
-      "attendance": 14000,
-      "audience": "business",
-      "notes": "東7・8ホール。商談展（業界関係者中心）。来場者はホール数からの概算（2ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-d69cbe0f1c25"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "nano tech 第26回国際ナノテクノロジー総合展・技術会議 ほか7展（合同開催）",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 56000,
-      "audience": "business",
-      "notes": "西1-4ホール、南1-4ホール。商談展（業界関係者中心）。来場者はホール数からの概算（8ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-4781e9123b12"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "CONVERTECH",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 14000,
-      "audience": "business",
-      "notes": "西2・4ホール。商談展（業界関係者中心）。来場者はホール数からの概算（2ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-1c9a95f90258"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "新機能性材料展",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 14000,
-      "audience": "business",
-      "notes": "西3・4ホール。商談展（業界関係者中心）。来場者はホール数からの概算（2ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-3675b91cef6c"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "グリーンマテリアル",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 7000,
-      "audience": "business",
-      "notes": "西3ホール。商談展（業界関係者中心）。来場者はホール数からの概算（1ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-7e737306eb01"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "3DECOtech",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 7000,
-      "audience": "business",
-      "notes": "西4ホール。商談展（業界関係者中心）。来場者はホール数からの概算（1ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-b41df9e508c2"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "WELL-BEING TECHNOLOGY",
-      "venue": "東京ビッグサイト",
-      "category": "exhibition",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 14000,
-      "audience": "business",
-      "notes": "南1・2ホール。商談展（業界関係者中心）。来場者はホール数からの概算（2ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-20175a82f54d"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "十二月大歌舞伎（第一部）",
-      "venue": "歌舞伎座",
-      "category": "theater",
-      "start": "11:00",
-      "end": "14:00",
-      "attendance": 1500,
-      "audience": "senior_wealthy",
-      "notes": "歌舞伎の第一部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
-      "source": "kabuki-bito.jp",
-      "id": "tokyo-f1a775788acd"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "ミノタウロスの皿",
-      "venue": "新国立劇場（小劇場）",
-      "category": "theater",
-      "start": "14:00",
-      "end": "16:30",
-      "attendance": 397,
-      "audience": "general",
-      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
-      "source": "nntt.jac.go.jp",
-      "id": "tokyo-9853df7653ad"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "十二月大歌舞伎（第二部）",
-      "venue": "歌舞伎座",
-      "category": "theater",
-      "start": "14:30",
-      "end": "18:00",
-      "attendance": 1500,
-      "audience": "senior_wealthy",
-      "notes": "歌舞伎の第二部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
-      "source": "kabuki-bito.jp",
-      "id": "tokyo-1cffdee9988e"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "Saucy Dog",
-      "venue": "有明アリーナ",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 12000,
-      "audience": "general",
-      "notes": "開演時刻は一覧に未掲載のため18:00と仮置き。公演サイトで要確認",
-      "source": "ariake-arena.tokyo",
-      "id": "tokyo-715e0996d23a"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "MA55IVE THE RAMPAGE MA55IVE THE RAMPAGE 3rd LIVE TOUR 2026 “M5V” ～DEPARTURE～",
-      "venue": "東京ガーデンシアター",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 7000,
-      "audience": "youth",
-      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
-      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
-      "id": "tokyo-cdab388f1294"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "十二月大歌舞伎（第三部）",
-      "venue": "歌舞伎座",
-      "category": "theater",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 1500,
-      "audience": "senior_wealthy",
-      "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
-      "source": "kabuki-bito.jp",
-      "id": "tokyo-c18fcee2ab51"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "第27回慶應科学技術展",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-4dd1710a3b10"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "STOMP ストンプ",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-6a378ec495f8"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "真⼭りか 真⼭りか⽣誕ソロライブ「まやまにあ-Level.11-」",
-      "venue": "Zepp DiverCity",
-      "category": "concert",
-      "start": "19:00",
-      "end": "21:30",
-      "attendance": 2400,
-      "audience": "youth",
-      "notes": "OPEN 18:15。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-9e56718efb7d"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "Zilqy Zilqy Tour 2026 「Birth of Riot」",
-      "venue": "Zepp Shinjuku",
-      "category": "concert",
-      "start": "19:00",
-      "end": "21:30",
-      "attendance": 1500,
-      "audience": "youth",
-      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-dfa2ce1cdc20"
-    },
     {
       "date": "2026-12-17",
       "name": "東京ケアウィーク’26 ほか6展（合同開催）",
@@ -2447,46 +2213,118 @@ window.TAXI_APP_DATA = {
       "notes": "コンサート想定。18:30開演で推定",
       "source": "t-i-forum.co.jp",
       "id": "tokyo-f429adfc05bd"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "ふぉ～ゆ～（福田悠太・辰巳雄大・越岡裕貴・松崎祐介） ENTA!9 4U.Zepp in de SHOW（1回目）",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "12:00",
+      "end": "14:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 11:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-ff540c9a3023"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "花組『エリザベート－愛と死の輪舞（ロンド）－』",
+      "venue": "東京宝塚劇場",
+      "category": "theater",
+      "start": "15:30",
+      "end": "18:30",
+      "attendance": 2000,
+      "audience": "senior_wealthy",
+      "notes": "土日は11時回あり。月曜は標準休演日として除外",
+      "source": "kageki.hankyu.co.jp/revue",
+      "id": "tokyo-f7fe0ccc49d5"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "ふぉ～ゆ～（福田悠太・辰巳雄大・越岡裕貴・松崎祐介） ENTA!9 4U.Zepp in de SHOW（2回目）",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-374811079d7f"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "moonriders moonriders LIVE 2026 The Tokyo 7",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-bc5c1c29ccae"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Hi-Fi Un!corn Hi-Fi Un!corn 2026 LIVE HOUSE TOUR Ⅱ - TELESCOPE - 追加公演",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-abb4a86c3e26"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "DAIBAKUSHOW 2026",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-5e20fda69dcd"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "明治ミルクチョコレート100周年展",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-6ea69891d9ce"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "「ドラゴンクエスト」ウインドオーケストラコンサート",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-5d26990e37bf"
     }
   ],
   "weather": {
-    "2026-12-16": {
-      "weather_code": "200",
-      "weather": "くもり",
-      "pop_max": 10,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 10
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 10
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 10
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 10
-        }
-      ]
-    },
     "2026-12-17": {
       "weather_code": "203",
-      "weather": "くもり　朝　から　昼過ぎ　雨",
+      "weather": "くもり　朝　から　昼過ぎ　雨　後　晴れ",
       "pop_max": 80,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
         {
           "start_min": 360,
           "end_min": 720,
@@ -2495,7 +2333,7 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 50
+          "pop": 60
         },
         {
           "start_min": 1080,
@@ -2503,37 +2341,37 @@ window.TAXI_APP_DATA = {
           "pop": 10
         }
       ],
-      "temp_min": 5,
+      "temp_min": 8,
       "temp_max": 8
     },
     "2026-12-18": {
       "weather_code": "100",
       "weather": "晴れ",
-      "pop_max": 10,
-      "temp_min": 6,
-      "temp_max": 17,
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 6,
+      "temp_max": 16
     },
     "2026-12-19": {
       "weather_code": "200",
@@ -2695,7 +2533,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "garden_theater",
-      "count": 13
+      "count": 12
     },
     {
       "source": "nntt",
@@ -2703,7 +2541,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "kabukiza",
-      "count": 73
+      "count": 70
     },
     {
       "source": "national_stadium",
@@ -2727,11 +2565,11 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "annual",
-      "count": 0
+      "count": 1
     },
     {
       "source": "forum",
-      "count": 43
+      "count": 42
     }
   ],
   "errors": [

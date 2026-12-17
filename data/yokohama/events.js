@@ -1,35 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-16T18:27:46+09:00",
+  "generated_at": "2026-12-17T10:44:08+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-16",
-      "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～",
-      "venue": "横浜アリーナ",
-      "category": "festival",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 17000,
-      "audience": "general",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-e53be56abbc7"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "米津玄師 2026 TOUR / GHOST",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-6bfaa3bec390"
-    },
     {
       "date": "2026-12-17",
       "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（1回目）",
@@ -367,40 +341,99 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 14:30。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "k-arena.com",
       "id": "yokohama-3292ced3d173"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "D'ESPAIRSRAY LIVE 2026「CLIMAX」",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-64179c16b111"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "桑田佳祐 夏祭りツアー 2026 supported by カンロ",
+      "venue": "横浜アリーナ",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 17000,
+      "audience": "youth",
+      "notes": "OPEN 16:30。終了時刻は大型アリーナ公演の標準3時間で推定",
+      "source": "yokohama-arena.co.jp",
+      "id": "yokohama-d33d9c0da890"
     }
   ],
   "weather": {
-    "2026-12-16": {
-      "weather_code": "200",
-      "weather": "くもり",
-      "pop_max": 10,
+    "2026-12-17": {
+      "weather_code": "313",
+      "weather": "雨　夕方　から　くもり",
+      "pop_max": 70,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 70
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 70
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 70
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 70
         }
-      ]
+      ],
+      "temp_min": 9,
+      "temp_max": 11
     },
-    "2026-12-17": {
-      "weather_code": "203",
-      "weather": "くもり　朝　から　昼過ぎ　雨",
-      "pop_max": 90,
+    "2026-12-18": {
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 0,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 0
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 0
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 0
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 0
+        }
+      ],
+      "temp_min": 8,
+      "temp_max": 16
+    },
+    "2026-12-19": {
+      "weather_code": "200",
+      "weather": "くもり",
+      "pop_max": 30,
+      "temp_min": 8,
+      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
@@ -410,84 +443,25 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 90
+          "pop": 30
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 30
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 5,
-      "temp_max": 8
-    },
-    "2026-12-18": {
-      "weather_code": "100",
-      "weather": "晴れ",
-      "pop_max": 0,
-      "temp_min": 8,
-      "temp_max": 17,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ]
-    },
-    "2026-12-19": {
-      "weather_code": "200",
-      "pop_max": 40,
-      "temp_min": 8,
-      "temp_max": 14,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 40
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 40
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 40
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 40
+          "pop": 30
         }
       ]
     },
     "2026-12-20": {
       "weather_code": "203",
       "pop_max": 60,
-      "temp_min": 5,
-      "temp_max": 9,
+      "temp_min": 4,
+      "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
@@ -571,7 +545,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "201",
       "pop_max": 30,
       "temp_min": 5,
-      "temp_max": 12,
+      "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
@@ -592,6 +566,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 30
+        }
+      ]
+    },
+    "2026-12-24": {
+      "weather_code": "200",
+      "pop_max": 40,
+      "temp_min": 5,
+      "temp_max": 13,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 40
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 40
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 40
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 40
         }
       ]
     }
