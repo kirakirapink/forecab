@@ -1,61 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-17T10:44:08+09:00",
+  "generated_at": "2026-12-18T09:16:33+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-17",
-      "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（1回目）",
-      "venue": "横浜アリーナ",
-      "category": "festival",
-      "start": "13:00",
-      "end": "16:00",
-      "attendance": 17000,
-      "audience": "general",
-      "notes": "OPEN 12:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-20e8c313b848"
-    },
-    {
-      "date": "2026-12-17",
-      "name": "SKAramble Japan HEY-SMITH & 東京スカパラダイスオーケストラ Presents “SKAramble Japan”",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "17:30",
-      "end": "20:00",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 16:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-b8f5ab8d550e"
-    },
-    {
-      "date": "2026-12-17",
-      "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（2回目）",
-      "venue": "横浜アリーナ",
-      "category": "festival",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 17000,
-      "audience": "general",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-8d8bb2f45fe8"
-    },
-    {
-      "date": "2026-12-17",
-      "name": "米津玄師 2026 TOUR / GHOST",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-4c30d705825f"
-    },
     {
       "date": "2026-12-18",
       "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（1回目）",
@@ -367,41 +315,75 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 16:30。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "yokohama-arena.co.jp",
       "id": "yokohama-d33d9c0da890"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "福山☆冬の大感謝祭 其の二十四 — 福山雅治",
+      "venue": "Kアリーナ横浜",
+      "category": "concert",
+      "start": "16:00",
+      "end": "19:00",
+      "attendance": 20000,
+      "audience": "youth",
+      "notes": "OPEN 14:30。終了時刻は大型アリーナ公演の標準3時間で推定",
+      "source": "k-arena.com",
+      "id": "yokohama-9ea2c017528d"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "安倍霊明（アベレージ）、味野環九郎（アジ吉）、神崎治（おらんじ〜な）、橘かげまる（影。/かげまる） 、葛城司（Shiron）、ザ!!!コーラボーイ!!!（瀬⼾あさひ）、ジャック⾺ウアー（⾺⼈）、ヒロ ヤマモト（ちゃげぽよ。）、ブラックジャックス（あんない）、 元難波 登（ペレ夫） Dream On Live 2026-2027（1回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-baeb21126d23"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "安倍霊明（アベレージ）、味野環九郎（アジ吉）、神崎治（おらんじ〜な）、橘かげまる（影。/かげまる） 、葛城司（Shiron）、ザ!!!コーラボーイ!!!（瀬⼾あさひ）、ジャック⾺ウアー（⾺⼈）、ヒロ ヤマモト（ちゃげぽよ。）、ブラックジャックス（あんない）、 元難波 登（ペレ夫） Dream On Live 2026-2027（2回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "23:00",
+      "end": "01:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 22:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-d8a293eecd10"
     }
   ],
   "weather": {
-    "2026-12-17": {
-      "weather_code": "313",
-      "weather": "雨　夕方　から　くもり",
-      "pop_max": 70,
+    "2026-12-18": {
+      "weather_code": "101",
+      "weather": "晴れ　朝晩　くもり　所により　昼前　まで　霧",
+      "pop_max": 0,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 70
-        },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 70
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 70
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 70
+          "pop": 0
         }
       ],
-      "temp_min": 9,
-      "temp_max": 11
+      "temp_min": 16,
+      "temp_max": 16
     },
-    "2026-12-18": {
-      "weather_code": "100",
-      "weather": "晴れ",
+    "2026-12-19": {
+      "weather_code": "200",
+      "weather": "くもり　明け方　まで　晴れ",
       "pop_max": 0,
       "hourly": [
         {
@@ -425,37 +407,8 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 8,
-      "temp_max": 16
-    },
-    "2026-12-19": {
-      "weather_code": "200",
-      "weather": "くもり",
-      "pop_max": 30,
-      "temp_min": 8,
-      "temp_max": 15,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 30
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 30
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 30
-        }
-      ]
+      "temp_min": 9,
+      "temp_max": 15
     },
     "2026-12-20": {
       "weather_code": "203",
