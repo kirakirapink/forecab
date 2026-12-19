@@ -1,48 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-19T09:09:50+09:00",
+  "generated_at": "2026-12-20T08:46:11+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-19",
-      "name": "H//PE Princess 2026 H//PE Princess Fancon Tour「H//PY NEW YEAR」",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "15:00",
-      "end": "17:30",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-4cf5cc5f8d7e"
-    },
-    {
-      "date": "2026-12-19",
-      "name": "コブクロ",
-      "venue": "大阪城ホール",
-      "category": "concert",
-      "start": "16:00",
-      "end": "19:00",
-      "attendance": 16000,
-      "audience": "general",
-      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
-      "source": "osaka-johall.com",
-      "id": "osaka-e43633777b25"
-    },
-    {
-      "date": "2026-12-19",
-      "name": "LE SSERAFIM 2026 LE SSERAFIM TOUR ‘PUREFLOW’ IN KYOCERA DOME OSAKA",
-      "venue": "京セラドーム大阪",
-      "category": "concert",
-      "start": "17:00",
-      "end": "20:00",
-      "attendance": 45000,
-      "audience": "general",
-      "notes": "終了時刻はドームイベントの標準3時間で推定",
-      "source": "kyoceradome-osaka.jp",
-      "id": "osaka-2ec32e0421f1"
-    },
     {
       "date": "2026-12-20",
       "name": "原因は自分にある。 GNJB FC Limited Tour Laboratory – Ne（1回目）",
@@ -435,119 +396,91 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-19": {
-      "weather_code": "200",
-      "weather": "くもり　所により　雨",
-      "pop_max": 20,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 20
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 20
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 20
-        }
-      ],
-      "temp_min": 14,
-      "temp_max": 14
-    },
     "2026-12-20": {
-      "weather_code": "214",
-      "weather": "くもり　夕方　から　雨",
+      "weather_code": "302",
+      "weather": "雨　時々　くもり",
       "pop_max": 80,
       "hourly": [
         {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
-        {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 80
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 70
+          "pop": 80
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 80
+          "pop": 70
         }
       ],
-      "temp_min": 9,
-      "temp_max": 10
+      "temp_min": 10,
+      "temp_max": 12
     },
     "2026-12-21": {
-      "weather_code": "200",
-      "pop_max": 40,
-      "temp_min": 5,
-      "temp_max": 11,
+      "weather_code": "211",
+      "weather": "くもり　昼前　から　晴れ　所により　未明　雨",
+      "pop_max": 20,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 7,
+      "temp_max": 12
     },
     "2026-12-22": {
       "weather_code": "201",
-      "pop_max": 30,
-      "temp_min": 5,
+      "pop_max": 20,
+      "temp_min": 4,
       "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 20
         }
       ]
     },
     "2026-12-23": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 6,
+      "temp_min": 5,
       "temp_max": 14,
       "hourly": [
         {
@@ -575,7 +508,7 @@ window.TAXI_APP_DATA = {
     "2026-12-24": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 7,
+      "temp_min": 6,
       "temp_max": 13,
       "hourly": [
         {
@@ -627,6 +560,34 @@ window.TAXI_APP_DATA = {
           "pop": 50
         }
       ]
+    },
+    "2026-12-26": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 5,
+      "temp_max": 10,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
+        }
+      ]
     }
   },
   "fetch_stats": [
@@ -640,7 +601,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "osaka_johall",
-      "count": 8
+      "count": 7
     }
   ],
   "errors": [

@@ -1,35 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-19T09:09:29+09:00",
+  "generated_at": "2026-12-20T08:45:53+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-19",
-      "name": "ヒルクライム ヒルクライム ZEPP TOUR「2026」",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "17:00",
-      "end": "19:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-41457d5c14c0"
-    },
-    {
-      "date": "2026-12-19",
-      "name": "優里 2026年 最後の単独公演",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-6d27235b73c1"
-    },
     {
       "date": "2026-12-20",
       "name": "夜光性アミューズ/MEGAFON/TENRIN/chuLa/Appare!/高嶺のなでしこ/FES☆TIVE/STAiNY/RiNCENT♯/ラナキュラ/Bunny La Crew/Pastel Closet/パラディーク/Ill/パラレルサイダー/ZUTTOMOTTO/ハルカエコー/なみだ色の消しごむ/ラストシーン YORU-FES Vol.12",
@@ -318,49 +292,20 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-19": {
-      "weather_code": "200",
-      "weather": "くもり",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 14,
-      "temp_max": 14
-    },
     "2026-12-20": {
-      "weather_code": "315",
-      "weather": "雨　夜遅く　雪",
-      "pop_max": 80,
+      "weather_code": "304",
+      "weather": "雨か雪",
+      "pop_max": 90,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 20
-        },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 60
+          "pop": 90
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 80
+          "pop": 90
         },
         {
           "start_min": 1080,
@@ -369,18 +314,17 @@ window.TAXI_APP_DATA = {
         }
       ],
       "temp_min": 6,
-      "temp_max": 6
+      "temp_max": 10
     },
     "2026-12-21": {
-      "weather_code": "260",
-      "pop_max": 60,
-      "temp_min": 1,
-      "temp_max": 8,
+      "weather_code": "371",
+      "weather": "雪か雨　昼前　から　くもり",
+      "pop_max": 70,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 70
         },
         {
           "start_min": 360,
@@ -390,76 +334,78 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 40
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 60
+          "pop": 20
         }
-      ]
+      ],
+      "temp_min": 2,
+      "temp_max": 6
     },
     "2026-12-22": {
       "weather_code": "200",
-      "pop_max": 40,
+      "pop_max": 30,
       "temp_min": 3,
       "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 30
         }
       ]
     },
     "2026-12-23": {
-      "weather_code": "200",
-      "pop_max": 40,
+      "weather_code": "201",
+      "pop_max": 30,
       "temp_min": 4,
       "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 30
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 30
         }
       ]
     },
     "2026-12-24": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 5,
-      "temp_max": 11,
+      "temp_min": 6,
+      "temp_max": 12,
       "hourly": [
         {
           "start_min": 0,
@@ -487,7 +433,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "202",
       "pop_max": 50,
       "temp_min": 6,
-      "temp_max": 11,
+      "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
@@ -508,6 +454,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 50
+        }
+      ]
+    },
+    "2026-12-26": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 6,
+      "temp_max": 12,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
         }
       ]
     }
