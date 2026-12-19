@@ -1,48 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-18T09:16:33+09:00",
+  "generated_at": "2026-12-19T09:09:29+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-18",
-      "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（1回目）",
-      "venue": "横浜アリーナ",
-      "category": "festival",
-      "start": "13:00",
-      "end": "16:00",
-      "attendance": 17000,
-      "audience": "general",
-      "notes": "OPEN 12:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-d1ba4919bcc8"
-    },
-    {
-      "date": "2026-12-18",
-      "name": "GKKJ CLIMAX OF THE YEAR 2026",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "17:00",
-      "end": "19:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 16:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-2bdd6c52993a"
-    },
-    {
-      "date": "2026-12-18",
-      "name": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～（2回目）",
-      "venue": "横浜アリーナ",
-      "category": "festival",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 17000,
-      "audience": "general",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-6fb1f8ed590a"
-    },
     {
       "date": "2026-12-19",
       "name": "ヒルクライム ヒルクライム ZEPP TOUR「2026」",
@@ -357,40 +318,11 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-18": {
-      "weather_code": "101",
-      "weather": "晴れ　朝晩　くもり　所により　昼前　まで　霧",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 16,
-      "temp_max": 16
-    },
     "2026-12-19": {
       "weather_code": "200",
-      "weather": "くもり　明け方　まで　晴れ",
+      "weather": "くもり",
       "pop_max": 0,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
         {
           "start_min": 360,
           "end_min": 720,
@@ -407,19 +339,18 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 9,
-      "temp_max": 15
+      "temp_min": 14,
+      "temp_max": 14
     },
     "2026-12-20": {
-      "weather_code": "203",
-      "pop_max": 60,
-      "temp_min": 4,
-      "temp_max": 10,
+      "weather_code": "315",
+      "weather": "雨　夜遅く　雪",
+      "pop_max": 80,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 20
         },
         {
           "start_min": 360,
@@ -429,48 +360,50 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 80
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 60
+          "pop": 80
         }
-      ]
+      ],
+      "temp_min": 6,
+      "temp_max": 6
     },
     "2026-12-21": {
-      "weather_code": "202",
-      "pop_max": 50,
-      "temp_min": 4,
+      "weather_code": "260",
+      "pop_max": 60,
+      "temp_min": 1,
       "temp_max": 8,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 50
+          "pop": 60
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 50
+          "pop": 60
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 50
+          "pop": 60
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 50
+          "pop": 60
         }
       ]
     },
     "2026-12-22": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 5,
-      "temp_max": 11,
+      "temp_min": 3,
+      "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
@@ -495,37 +428,9 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-23": {
-      "weather_code": "201",
-      "pop_max": 30,
-      "temp_min": 5,
-      "temp_max": 11,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 30
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 30
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 30
-        }
-      ]
-    },
-    "2026-12-24": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 5,
+      "temp_min": 4,
       "temp_max": 13,
       "hourly": [
         {
@@ -549,6 +454,62 @@ window.TAXI_APP_DATA = {
           "pop": 40
         }
       ]
+    },
+    "2026-12-24": {
+      "weather_code": "200",
+      "pop_max": 40,
+      "temp_min": 5,
+      "temp_max": 11,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 40
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 40
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 40
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 40
+        }
+      ]
+    },
+    "2026-12-25": {
+      "weather_code": "202",
+      "pop_max": 50,
+      "temp_min": 6,
+      "temp_max": 11,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 50
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 50
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 50
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 50
+        }
+      ]
     }
   },
   "fetch_stats": [
@@ -558,14 +519,15 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "k_arena",
-      "count": 14
+      "count": 25
     },
     {
       "source": "yokohama_arena",
-      "count": 16
+      "count": 35
     }
   ],
   "errors": [
-    "[npb] 取得失敗 https://npb.jp/games/2026/schedule_12_detail.html: HTTP Error 404: Not Found"
+    "[npb] 取得失敗 https://npb.jp/games/2026/schedule_12_detail.html: HTTP Error 404: Not Found",
+    "[npb] 取得失敗 https://npb.jp/games/2027/schedule_01_detail.html: HTTP Error 404: Not Found"
   ]
 };
