@@ -1,48 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-20T08:46:11+09:00",
+  "generated_at": "2026-12-21T09:16:17+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-20",
-      "name": "原因は自分にある。 GNJB FC Limited Tour Laboratory – Ne（1回目）",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "15:00",
-      "end": "17:30",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-4e9e4ea44836"
-    },
-    {
-      "date": "2026-12-20",
-      "name": "LE SSERAFIM 2026 LE SSERAFIM TOUR ‘PUREFLOW’ IN KYOCERA DOME OSAKA",
-      "venue": "京セラドーム大阪",
-      "category": "concert",
-      "start": "16:00",
-      "end": "19:00",
-      "attendance": 45000,
-      "audience": "general",
-      "notes": "終了時刻はドームイベントの標準3時間で推定",
-      "source": "kyoceradome-osaka.jp",
-      "id": "osaka-bedea860a3c2"
-    },
-    {
-      "date": "2026-12-20",
-      "name": "原因は自分にある。 GNJB FC Limited Tour Laboratory – Ne（2回目）",
-      "venue": "Zepp Osaka Bayside",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 2800,
-      "audience": "youth",
-      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "osaka-f5ed0260c9ae"
-    },
     {
       "date": "2026-12-21",
       "name": "MAN WITH A MISSION MAN WITH A MISSION Presents Firestarter Tour 2026",
@@ -382,6 +343,19 @@ window.TAXI_APP_DATA = {
       "id": "osaka-8a4dae1c2735"
     },
     {
+      "date": "2026-12-31",
+      "name": "aiko",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "22:00",
+      "end": "01:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-4d0a247df3af"
+    },
+    {
       "date": "2027-01-01",
       "name": "なにわ男子 なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～",
       "venue": "京セラドーム大阪",
@@ -396,40 +370,11 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-20": {
-      "weather_code": "302",
-      "weather": "雨　時々　くもり",
-      "pop_max": 80,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 80
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 80
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 70
-        }
-      ],
-      "temp_min": 10,
-      "temp_max": 12
-    },
     "2026-12-21": {
       "weather_code": "211",
-      "weather": "くもり　昼前　から　晴れ　所により　未明　雨",
-      "pop_max": 20,
+      "weather": "くもり　昼過ぎ　から　晴れ",
+      "pop_max": 10,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 20
-        },
         {
           "start_min": 360,
           "end_min": 720,
@@ -438,7 +383,7 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 1080,
@@ -446,36 +391,37 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 7,
-      "temp_max": 12
+      "temp_min": 11,
+      "temp_max": 11
     },
     "2026-12-22": {
-      "weather_code": "201",
-      "pop_max": 20,
-      "temp_min": 4,
-      "temp_max": 13,
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 5,
+      "temp_max": 13
     },
     "2026-12-23": {
       "weather_code": "101",
@@ -508,8 +454,8 @@ window.TAXI_APP_DATA = {
     "2026-12-24": {
       "weather_code": "200",
       "pop_max": 40,
-      "temp_min": 6,
-      "temp_max": 13,
+      "temp_min": 7,
+      "temp_max": 14,
       "hourly": [
         {
           "start_min": 0,
@@ -565,7 +511,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "201",
       "pop_max": 30,
       "temp_min": 5,
-      "temp_max": 10,
+      "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
@@ -588,6 +534,34 @@ window.TAXI_APP_DATA = {
           "pop": 30
         }
       ]
+    },
+    "2026-12-27": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 4,
+      "temp_max": 9,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
     }
   },
   "fetch_stats": [
@@ -601,7 +575,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "osaka_johall",
-      "count": 7
+      "count": 8
     }
   ],
   "errors": [

@@ -1,48 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-20T08:45:53+09:00",
+  "generated_at": "2026-12-21T09:15:58+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-20",
-      "name": "夜光性アミューズ/MEGAFON/TENRIN/chuLa/Appare!/高嶺のなでしこ/FES☆TIVE/STAiNY/RiNCENT♯/ラナキュラ/Bunny La Crew/Pastel Closet/パラディーク/Ill/パラレルサイダー/ZUTTOMOTTO/ハルカエコー/なみだ色の消しごむ/ラストシーン YORU-FES Vol.12",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "12:00",
-      "end": "14:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 11:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-71a7a72c5c22"
-    },
-    {
-      "date": "2026-12-20",
-      "name": "UVERworld LIVE “危ない” TOUR 2026",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "16:00",
-      "end": "19:00",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 14:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-f857a8883fa7"
-    },
-    {
-      "date": "2026-12-20",
-      "name": "星降る晩餐会 — tuki. / 星街すいせい",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "17:30",
-      "end": "20:30",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 16:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-cdf925e3a30d"
-    },
     {
       "date": "2026-12-21",
       "name": "UVERworld LIVE “危ない” TOUR 2026 ～TAKUYA∞ 生誕祭～",
@@ -214,6 +175,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2026-12-29",
+      "name": "Appare! / Palette Parade / UtaGe! / パラディーク / myojou / HzMe PLAYYTE Premium Party vol.2",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "11:00",
+      "end": "13:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 10:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-29f59a78ed0a"
+    },
+    {
+      "date": "2026-12-29",
       "name": "福山☆冬の大感謝祭 其の二十四 — 福山雅治",
       "venue": "Kアリーナ横浜",
       "category": "concert",
@@ -292,40 +266,11 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-20": {
-      "weather_code": "304",
-      "weather": "雨か雪",
-      "pop_max": 90,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 90
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 90
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 80
-        }
-      ],
-      "temp_min": 6,
-      "temp_max": 10
-    },
     "2026-12-21": {
-      "weather_code": "371",
-      "weather": "雪か雨　昼前　から　くもり",
-      "pop_max": 70,
+      "weather_code": "207",
+      "weather": "くもり　朝　から　昼過ぎ　雨か雪　後　晴れ",
+      "pop_max": 60,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 70
-        },
         {
           "start_min": 360,
           "end_min": 720,
@@ -334,70 +279,71 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 0
         }
       ],
-      "temp_min": 2,
-      "temp_max": 6
+      "temp_min": 4,
+      "temp_max": 4
     },
     "2026-12-22": {
-      "weather_code": "200",
-      "pop_max": 30,
-      "temp_min": 3,
-      "temp_max": 10,
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 2,
+      "temp_max": 11
     },
     "2026-12-23": {
-      "weather_code": "201",
-      "pop_max": 30,
+      "weather_code": "101",
+      "pop_max": 20,
       "temp_min": 4,
       "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 20
         }
       ]
     },
@@ -405,7 +351,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "200",
       "pop_max": 40,
       "temp_min": 6,
-      "temp_max": 12,
+      "temp_max": 14,
       "hourly": [
         {
           "start_min": 0,
@@ -432,7 +378,7 @@ window.TAXI_APP_DATA = {
     "2026-12-25": {
       "weather_code": "202",
       "pop_max": 50,
-      "temp_min": 6,
+      "temp_min": 7,
       "temp_max": 13,
       "hourly": [
         {
@@ -460,8 +406,36 @@ window.TAXI_APP_DATA = {
     "2026-12-26": {
       "weather_code": "201",
       "pop_max": 30,
-      "temp_min": 6,
-      "temp_max": 12,
+      "temp_min": 5,
+      "temp_max": 13,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
+        }
+      ]
+    },
+    "2026-12-27": {
+      "weather_code": "101",
+      "pop_max": 30,
+      "temp_min": 4,
+      "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
@@ -489,7 +463,7 @@ window.TAXI_APP_DATA = {
   "fetch_stats": [
     {
       "source": "zepp",
-      "count": 28
+      "count": 29
     },
     {
       "source": "k_arena",
