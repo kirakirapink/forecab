@@ -1,22 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-21T09:15:58+09:00",
+  "generated_at": "2026-12-22T11:35:27+09:00",
   "region": "yokohama",
-  "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
+  "source": "自動取得: k-arena.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-21",
-      "name": "UVERworld LIVE “危ない” TOUR 2026 ～TAKUYA∞ 生誕祭～",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-3d4537b0ce29"
-    },
     {
       "date": "2026-12-22",
       "name": "＃らぶしっく / #Luvless #Lab♡Sync Zepp TOUR 2026【CHU♡華パラダイス】",
@@ -55,19 +42,6 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "yokohama-24c2b2deab3a"
-    },
-    {
-      "date": "2026-12-24",
-      "name": "Idol Xmas Fes 2026",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "15:00",
-      "end": "18:00",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 13:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-c9f6b27db7af"
     },
     {
       "date": "2026-12-24",
@@ -161,19 +135,6 @@ window.TAXI_APP_DATA = {
       "id": "yokohama-4adbcc77c15a"
     },
     {
-      "date": "2026-12-28",
-      "name": "桑田佳祐 夏祭りツアー 2026 supported by カンロ",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:30",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-23a099c5dcfd"
-    },
-    {
       "date": "2026-12-29",
       "name": "Appare! / Palette Parade / UtaGe! / パラディーク / myojou / HzMe PLAYYTE Premium Party vol.2",
       "venue": "KT Zepp Yokohama",
@@ -211,19 +172,6 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "yokohama-64179c16b111"
-    },
-    {
-      "date": "2026-12-30",
-      "name": "桑田佳祐 夏祭りツアー 2026 supported by カンロ",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 16:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-d33d9c0da890"
     },
     {
       "date": "2026-12-31",
@@ -266,30 +214,6 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-21": {
-      "weather_code": "207",
-      "weather": "くもり　朝　から　昼過ぎ　雨か雪　後　晴れ",
-      "pop_max": 60,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 60
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 50
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 4,
-      "temp_max": 4
-    },
     "2026-12-22": {
       "weather_code": "100",
       "weather": "晴れ",
@@ -316,126 +240,184 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 2,
+      "temp_min": 11,
       "temp_max": 11
     },
     "2026-12-23": {
-      "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 4,
-      "temp_max": 13,
+      "weather_code": "110",
+      "weather": "晴れ　昼前　から　時々　くもり",
+      "pop_max": 10,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 10
         }
-      ]
+      ],
+      "temp_min": 4,
+      "temp_max": 13
     },
     "2026-12-24": {
-      "weather_code": "200",
-      "pop_max": 40,
-      "temp_min": 6,
-      "temp_max": 14,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 40
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 40
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 40
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 40
-        }
-      ]
-    },
-    "2026-12-25": {
       "weather_code": "202",
+      "weather": "くもり　一時　雨",
       "pop_max": 50,
-      "temp_min": 7,
-      "temp_max": 13,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 50
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 50
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 50
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 50
-        }
-      ]
-    },
-    "2026-12-26": {
-      "weather_code": "201",
-      "pop_max": 30,
       "temp_min": 5,
       "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 50
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 50
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 50
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 50
+        }
+      ]
+    },
+    "2026-12-25": {
+      "weather_code": "202",
+      "pop_max": 60,
+      "temp_min": 8,
+      "temp_max": 13,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 60
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 60
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 60
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 60
+        }
+      ]
+    },
+    "2026-12-26": {
+      "weather_code": "200",
+      "pop_max": 40,
+      "temp_min": 4,
+      "temp_max": 12,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 40
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 40
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 40
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 40
         }
       ]
     },
     "2026-12-27": {
       "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 2,
+      "temp_max": 9,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
+    },
+    "2026-12-28": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 3,
+      "temp_max": 10,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
+    },
+    "2026-12-29": {
+      "weather_code": "201",
       "pop_max": 30,
       "temp_min": 4,
-      "temp_max": 11,
+      "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
@@ -468,14 +450,11 @@ window.TAXI_APP_DATA = {
     {
       "source": "k_arena",
       "count": 25
-    },
-    {
-      "source": "yokohama_arena",
-      "count": 35
     }
   ],
   "errors": [
     "[npb] 取得失敗 https://npb.jp/games/2026/schedule_12_detail.html: HTTP Error 404: Not Found",
-    "[npb] 取得失敗 https://npb.jp/games/2027/schedule_01_detail.html: HTTP Error 404: Not Found"
+    "[npb] 取得失敗 https://npb.jp/games/2027/schedule_01_detail.html: HTTP Error 404: Not Found",
+    "[yokohama_arena] 取得失敗 https://www.yokohama-arena.co.jp/event/202612?_format=json: HTTP Error 503: Service Temporarily Unavailable"
   ]
 };
