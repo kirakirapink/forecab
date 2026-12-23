@@ -1,139 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-22T11:35:11+09:00",
+  "generated_at": "2026-12-23T10:06:58+09:00",
   "region": "tokyo",
   "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + t-i-forum.co.jp + zepp.co.jp + 年次マスタ",
   "events": [
-    {
-      "date": "2026-12-22",
-      "name": "令和8年度TOKYO障害者マッチング応援フェスタ",
-      "venue": "東京ビッグサイト",
-      "category": "festival",
-      "start": "10:00",
-      "end": "17:00",
-      "attendance": 14000,
-      "audience": "youth",
-      "notes": "南3・4ホール。一般公開。来場者はホール数からの概算（2ホール）",
-      "source": "bigsight.jp",
-      "id": "tokyo-d77b74db2d5d"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "十二月大歌舞伎（第一部）",
-      "venue": "歌舞伎座",
-      "category": "theater",
-      "start": "11:00",
-      "end": "14:00",
-      "attendance": 1500,
-      "audience": "senior_wealthy",
-      "notes": "歌舞伎の第一部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
-      "source": "kabuki-bito.jp",
-      "id": "tokyo-3d35d7a23410"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "十二月大歌舞伎（第二部）",
-      "venue": "歌舞伎座",
-      "category": "theater",
-      "start": "14:30",
-      "end": "18:00",
-      "attendance": 1500,
-      "audience": "senior_wealthy",
-      "notes": "歌舞伎の第二部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
-      "source": "kabuki-bito.jp",
-      "id": "tokyo-deb044e927a2"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "花組『エリザベート－愛と死の輪舞（ロンド）－』",
-      "venue": "東京宝塚劇場",
-      "category": "theater",
-      "start": "15:30",
-      "end": "18:30",
-      "attendance": 2000,
-      "audience": "senior_wealthy",
-      "notes": "土日は11時回あり。月曜は標準休演日として除外",
-      "source": "kageki.hankyu.co.jp/revue",
-      "id": "tokyo-5c53ae864df5"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "KAWAII LAB. MATES/CiON/最終未来少女/SUNNY PARADE/透色ドロップ/Toi Toi Toi/NEVER END ROLL/花いろは/fav me/WHITE SCORPION ONE AND ONLY",
-      "venue": "Zepp Shinjuku",
-      "category": "concert",
-      "start": "15:45",
-      "end": "18:15",
-      "attendance": 1500,
-      "audience": "youth",
-      "notes": "OPEN 15:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-0befcb1be9e5"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "博衣こより Hakui Koyori 1st Live “Dream Spark”",
-      "venue": "東京ガーデンシアター",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 7000,
-      "audience": "youth",
-      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
-      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
-      "id": "tokyo-e9a43b1d6e0d"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "十二月大歌舞伎（第三部）",
-      "venue": "歌舞伎座",
-      "category": "theater",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 1500,
-      "audience": "senior_wealthy",
-      "notes": "歌舞伎の第三部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
-      "source": "kabuki-bito.jp",
-      "id": "tokyo-15cbcac89c36"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "マキシマム ザ ホルモン マキシマム ザ ホルモン × SiM 〜ゆく太 くる太〜",
-      "venue": "Zepp Haneda",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 2900,
-      "audience": "youth",
-      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-544218f7e2c7"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "STOMP ストンプ",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-bb19a7b3fa27"
-    },
-    {
-      "date": "2026-12-22",
-      "name": "有安杏果 有安杏果 LIVE 2026 \"雫ノ音\"",
-      "venue": "Zepp DiverCity",
-      "category": "concert",
-      "start": "19:00",
-      "end": "21:30",
-      "attendance": 2400,
-      "audience": "youth",
-      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-d81cf0c4aaf0"
-    },
     {
       "date": "2026-12-23",
       "name": "令和8年度TOKYO障害者マッチング応援フェスタ",
@@ -1602,48 +1472,53 @@ window.TAXI_APP_DATA = {
       "notes": "歌舞伎の夜の部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
       "source": "kabuki-bito.jp",
       "id": "tokyo-af9f9fdddcae"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "初春大歌舞伎（昼の部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "11:00",
+      "end": "15:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の昼の部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-ab76d94f8c24"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "花組『エリザベート－愛と死の輪舞（ロンド）－』",
+      "venue": "東京宝塚劇場",
+      "category": "theater",
+      "start": "15:30",
+      "end": "18:30",
+      "attendance": 2000,
+      "audience": "senior_wealthy",
+      "notes": "土日は11時回あり。月曜は標準休演日として除外",
+      "source": "kageki.hankyu.co.jp/revue",
+      "id": "tokyo-951ecbdb1d84"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "初春大歌舞伎（夜の部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "16:30",
+      "end": "21:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の夜の部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-99f1f79550d4"
     }
   ],
   "weather": {
-    "2026-12-22": {
-      "weather_code": "100",
-      "weather": "晴れ",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 11,
-      "temp_max": 11
-    },
     "2026-12-23": {
-      "weather_code": "110",
-      "weather": "晴れ　昼前　から　時々　くもり",
-      "pop_max": 10,
+      "weather_code": "111",
+      "weather": "晴れ　昼過ぎ　から　くもり　所により　夜遅く　雨",
+      "pop_max": 20,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
         {
           "start_min": 360,
           "end_min": 720,
@@ -1657,18 +1532,16 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 20
         }
       ],
-      "temp_min": 3,
+      "temp_min": 13,
       "temp_max": 13
     },
     "2026-12-24": {
-      "weather_code": "202",
-      "weather": "くもり　一時　雨",
+      "weather_code": "102",
+      "weather": "くもり　後　晴れ　明け方　まで　雨",
       "pop_max": 50,
-      "temp_min": 5,
-      "temp_max": 13,
       "hourly": [
         {
           "start_min": 0,
@@ -1678,19 +1551,21 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 50
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 50
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 50
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 6,
+      "temp_max": 16
     },
     "2026-12-25": {
       "weather_code": "202",
@@ -1852,15 +1727,15 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "garden_theater",
-      "count": 8
+      "count": 7
     },
     {
       "source": "nntt",
-      "count": 54
+      "count": 56
     },
     {
       "source": "kabukiza",
-      "count": 66
+      "count": 65
     },
     {
       "source": "national_stadium",
@@ -1880,7 +1755,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "takarazuka",
-      "count": 234
+      "count": 272
     },
     {
       "source": "annual",
@@ -1888,7 +1763,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "forum",
-      "count": 25
+      "count": 24
     }
   ],
   "errors": [
