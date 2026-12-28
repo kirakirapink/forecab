@@ -1,48 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-27T09:25:26+09:00",
+  "generated_at": "2026-12-28T09:42:43+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-27",
-      "name": "TAGRIGHT TAGRIGHT ZEPP TOUR 「Take A Guess」（1回目）",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "15:30",
-      "end": "18:00",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 14:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-817d92057bb7"
-    },
-    {
-      "date": "2026-12-27",
-      "name": "福山☆冬の大感謝祭 其の二十四 — 福山雅治",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "16:00",
-      "end": "19:00",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 14:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-8450e5cefde4"
-    },
-    {
-      "date": "2026-12-27",
-      "name": "TAGRIGHT TAGRIGHT ZEPP TOUR 「Take A Guess」（2回目）",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "19:30",
-      "end": "22:00",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 18:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-4adbcc77c15a"
-    },
     {
       "date": "2026-12-28",
       "name": "桑田佳祐 夏祭りツアー 2026 supported by カンロ",
@@ -237,18 +198,31 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "k-arena.com",
       "id": "yokohama-cd7ded5a413a"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "hololive RECORDS MUSIC STAGE 2027 — DAY2：角巻わため / こぼ・かなえる / 白上フブキ / FLOW GLOW",
+      "venue": "Kアリーナ横浜",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 20000,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
+      "source": "k-arena.com",
+      "id": "yokohama-4bfbce55b58c"
     }
   ],
   "weather": {
-    "2026-12-27": {
+    "2026-12-28": {
       "weather_code": "100",
       "weather": "晴れ",
-      "pop_max": 10,
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 0
         },
         {
           "start_min": 720,
@@ -261,10 +235,10 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 9,
-      "temp_max": 9
+      "temp_min": 12,
+      "temp_max": 12
     },
-    "2026-12-28": {
+    "2026-12-29": {
       "weather_code": "100",
       "weather": "晴れ",
       "pop_max": 0,
@@ -290,42 +264,14 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 2,
-      "temp_max": 11
-    },
-    "2026-12-29": {
-      "weather_code": "101",
-      "pop_max": 10,
-      "temp_min": 5,
-      "temp_max": 13,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 10
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 10
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 10
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 10
-        }
-      ]
+      "temp_min": 4,
+      "temp_max": 13
     },
     "2026-12-30": {
       "weather_code": "101",
       "pop_max": 10,
       "temp_min": 4,
-      "temp_max": 10,
+      "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
@@ -350,38 +296,38 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2026-12-31": {
-      "weather_code": "200",
-      "pop_max": 40,
+      "weather_code": "202",
+      "pop_max": 50,
       "temp_min": 4,
-      "temp_max": 10,
+      "temp_max": 8,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 40
+          "pop": 50
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 40
+          "pop": 50
         }
       ]
     },
     "2027-01-01": {
       "weather_code": "202",
       "pop_max": 60,
-      "temp_min": 5,
-      "temp_max": 15,
+      "temp_min": 6,
+      "temp_max": 17,
       "hourly": [
         {
           "start_min": 0,
@@ -408,8 +354,36 @@ window.TAXI_APP_DATA = {
     "2027-01-02": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 3,
-      "temp_max": 10,
+      "temp_min": 5,
+      "temp_max": 11,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
+    },
+    "2027-01-03": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 4,
+      "temp_max": 9,
       "hourly": [
         {
           "start_min": 0,
