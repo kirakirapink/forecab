@@ -1,126 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-28T09:42:26+09:00",
+  "generated_at": "2026-12-29T12:30:41+09:00",
   "region": "tokyo",
   "source": "自動取得: ariake-arena.tokyo + bigsight.jp + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + t-i-forum.co.jp + zepp.co.jp + 年次マスタ",
   "events": [
-    {
-      "date": "2026-12-28",
-      "name": "ふぉ～ゆ～（福田悠太・辰巳雄大・越岡裕貴・松崎祐介） ENTA!9 4U.Zepp in de SHOW（1回目）",
-      "venue": "Zepp DiverCity",
-      "category": "concert",
-      "start": "13:00",
-      "end": "15:30",
-      "attendance": 2400,
-      "audience": "youth",
-      "notes": "OPEN 12:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-a74251d8e5f5"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "ミノタウロスの皿",
-      "venue": "新国立劇場（小劇場）",
-      "category": "theater",
-      "start": "14:00",
-      "end": "16:30",
-      "attendance": 397,
-      "audience": "general",
-      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
-      "source": "nntt.jac.go.jp",
-      "id": "tokyo-4502ed207512"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "ふぉ～ゆ～（福田悠太・辰巳雄大・越岡裕貴・松崎祐介） ENTA!9 4U.Zepp in de SHOW（2回目）",
-      "venue": "Zepp DiverCity",
-      "category": "concert",
-      "start": "18:00",
-      "end": "20:30",
-      "attendance": 2400,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-c743c0eff9c5"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "Rockon Social Club KURE 5-56 Presents Rockon Social Club Tour 2026 WARRIORS",
-      "venue": "東京ガーデンシアター",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 7000,
-      "audience": "youth",
-      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
-      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
-      "id": "tokyo-8277491d8e47"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "PES PULL UP '26",
-      "venue": "Zepp Shinjuku",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 1500,
-      "audience": "youth",
-      "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-7308c6edc860"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "DIGIMON CONCERT ～2026 Anniversary & BEATBREAK～",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 4000,
-      "audience": "general",
-      "notes": "コンサート想定。18:30開演で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-1c2ee3fa7bd8"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "明治ミルクチョコレート100周年展",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 3000,
-      "audience": "general",
-      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-d6779a490d23"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "葉加瀬太郎 コンサートツアー 2026 〜30th Anniversary〜 THIS IS THIRTY",
-      "venue": "東京国際フォーラム",
-      "category": "concert",
-      "start": "18:30",
-      "end": "21:00",
-      "attendance": 4000,
-      "audience": "general",
-      "notes": "コンサート想定。18:30開演で推定",
-      "source": "t-i-forum.co.jp",
-      "id": "tokyo-efbbe6861532"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "OHM-Tanapak Fan Meeting in Tokyo 2026",
-      "venue": "Zepp Haneda",
-      "category": "concert",
-      "start": "19:00",
-      "end": "21:30",
-      "attendance": 2900,
-      "audience": "youth",
-      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-616ee7e4eb62"
-    },
     {
       "date": "2026-12-29",
       "name": "コミックマーケット109",
@@ -978,33 +861,87 @@ window.TAXI_APP_DATA = {
       "notes": "開演時刻は一覧に未掲載のため18:00と仮置き。公演サイトで要確認",
       "source": "ariake-arena.tokyo",
       "id": "tokyo-c473ce094fb4"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "初春大歌舞伎（昼の部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "11:00",
+      "end": "15:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の昼の部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-1bbc972685df"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "ベジャールの「くるみ割り人形」",
+      "venue": "新国立劇場（オペラパレス）",
+      "category": "theater",
+      "start": "12:00",
+      "end": "15:00",
+      "attendance": 1541,
+      "audience": "senior_wealthy",
+      "notes": "ジャンル: ballet。会場キャパ約1814席。終演時刻は180分想定。",
+      "source": "nntt.jac.go.jp",
+      "id": "tokyo-4257a7c874b0"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "The Four of Us",
+      "venue": "新国立劇場（小劇場）",
+      "category": "theater",
+      "start": "13:00",
+      "end": "15:30",
+      "attendance": 397,
+      "audience": "general",
+      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
+      "source": "nntt.jac.go.jp",
+      "id": "tokyo-2490057d9f56"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "大相撲一月場所（初場所）",
+      "venue": "両国国技館",
+      "category": "sports",
+      "start": "15:00",
+      "end": "18:00",
+      "attendance": 11000,
+      "audience": "senior_wealthy",
+      "notes": "初場所15日間。新年最初の本場所で観客層が特に厚い。打ち出し後の銀座・赤坂方面が定石。日付は要確認",
+      "source": "年次マスタ",
+      "id": "tokyo-b8525d5464b8"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "初春大歌舞伎（夜の部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "16:30",
+      "end": "21:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の夜の部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-f424ff62fde0"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "Ado",
+      "venue": "有明アリーナ",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 12000,
+      "audience": "general",
+      "notes": "開演時刻は一覧に未掲載のため18:00と仮置き。公演サイトで要確認",
+      "source": "ariake-arena.tokyo",
+      "id": "tokyo-a2e494787848"
     }
   ],
   "weather": {
-    "2026-12-28": {
-      "weather_code": "100",
-      "weather": "晴れ",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 11,
-      "temp_max": 11
-    },
     "2026-12-29": {
       "weather_code": "100",
       "weather": "晴れ",
@@ -1031,98 +968,100 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 1,
-      "temp_max": 12
+      "temp_min": 13,
+      "temp_max": 13
     },
     "2026-12-30": {
-      "weather_code": "101",
+      "weather_code": "111",
+      "weather": "晴れ　夕方　から　くもり",
       "pop_max": 10,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 0
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 0
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 0
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 10
+        }
+      ],
+      "temp_min": 2,
+      "temp_max": 11
+    },
+    "2026-12-31": {
+      "weather_code": "212",
+      "weather": "くもり　後　一時　雨",
+      "pop_max": 60,
       "temp_min": 3,
       "temp_max": 11,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 10
+          "pop": 60
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 10
+          "pop": 60
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 10
+          "pop": 60
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
-        }
-      ]
-    },
-    "2026-12-31": {
-      "weather_code": "202",
-      "pop_max": 50,
-      "temp_min": 3,
-      "temp_max": 10,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 50
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 50
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 50
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 50
+          "pop": 60
         }
       ]
     },
     "2027-01-01": {
       "weather_code": "202",
-      "pop_max": 60,
-      "temp_min": 4,
-      "temp_max": 17,
+      "pop_max": 50,
+      "temp_min": 2,
+      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 60
+          "pop": 50
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 60
+          "pop": 50
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 60
+          "pop": 50
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 60
+          "pop": 50
         }
       ]
     },
     "2027-01-02": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 3,
-      "temp_max": 11,
+      "temp_min": 2,
+      "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
@@ -1149,8 +1088,64 @@ window.TAXI_APP_DATA = {
     "2027-01-03": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 3,
-      "temp_max": 10,
+      "temp_min": 2,
+      "temp_max": 11,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
+    },
+    "2027-01-04": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 2,
+      "temp_max": 12,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
+    },
+    "2027-01-05": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 2,
+      "temp_max": 12,
       "hourly": [
         {
           "start_min": 0,
@@ -1194,7 +1189,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "garden_theater",
-      "count": 2
+      "count": 1
     },
     {
       "source": "nntt",
@@ -1202,7 +1197,7 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "kabukiza",
-      "count": 64
+      "count": 66
     },
     {
       "source": "national_stadium",
@@ -1226,11 +1221,11 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "annual",
-      "count": 5
+      "count": 6
     },
     {
       "source": "forum",
-      "count": 12
+      "count": 9
     }
   ],
   "errors": [
