@@ -1,35 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-29T12:30:58+09:00",
+  "generated_at": "2026-12-30T10:48:18+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-29",
-      "name": "Appare! / Palette Parade / UtaGe! / パラディーク / myojou / HzMe PLAYYTE Premium Party vol.2",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "11:00",
-      "end": "13:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 10:30。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-29f59a78ed0a"
-    },
-    {
-      "date": "2026-12-29",
-      "name": "福山☆冬の大感謝祭 其の二十四 — 福山雅治",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "16:00",
-      "end": "19:00",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 14:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-3292ced3d173"
-    },
     {
       "date": "2026-12-30",
       "name": "D'ESPAIRSRAY LIVE 2026「CLIMAX」",
@@ -227,9 +201,9 @@ window.TAXI_APP_DATA = {
     }
   ],
   "weather": {
-    "2026-12-29": {
-      "weather_code": "100",
-      "weather": "晴れ",
+    "2026-12-30": {
+      "weather_code": "111",
+      "weather": "晴れ　夕方　から　くもり",
       "pop_max": 0,
       "hourly": [
         {
@@ -253,18 +227,18 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 13,
-      "temp_max": 13
+      "temp_min": 11,
+      "temp_max": 11
     },
-    "2026-12-30": {
-      "weather_code": "111",
-      "weather": "晴れ　夕方　から　くもり",
-      "pop_max": 10,
+    "2026-12-31": {
+      "weather_code": "212",
+      "weather": "くもり　時々　晴れ　夜　雨",
+      "pop_max": 80,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 0
+          "pop": 10
         },
         {
           "start_min": 360,
@@ -274,50 +248,22 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 0
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 10
+          "pop": 80
         }
       ],
       "temp_min": 3,
       "temp_max": 11
     },
-    "2026-12-31": {
-      "weather_code": "214",
-      "weather": "くもり　後　雨",
-      "pop_max": 70,
-      "temp_min": 4,
-      "temp_max": 13,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 70
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 70
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 70
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 70
-        }
-      ]
-    },
     "2027-01-01": {
-      "weather_code": "202",
+      "weather_code": "102",
+      "weather": "晴れ　一時　雨",
       "pop_max": 50,
-      "temp_min": 4,
+      "temp_min": 2,
       "temp_max": 15,
       "hourly": [
         {
@@ -345,7 +291,7 @@ window.TAXI_APP_DATA = {
     "2027-01-02": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 3,
+      "temp_min": 2,
       "temp_max": 10,
       "hourly": [
         {
@@ -373,8 +319,8 @@ window.TAXI_APP_DATA = {
     "2027-01-03": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 4,
-      "temp_max": 10,
+      "temp_min": 3,
+      "temp_max": 9,
       "hourly": [
         {
           "start_min": 0,
@@ -401,8 +347,8 @@ window.TAXI_APP_DATA = {
     "2027-01-04": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 4,
-      "temp_max": 12,
+      "temp_min": 2,
+      "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
@@ -429,8 +375,36 @@ window.TAXI_APP_DATA = {
     "2027-01-05": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 4,
+      "temp_min": 3,
       "temp_max": 11,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
+    },
+    "2027-01-06": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 3,
+      "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
