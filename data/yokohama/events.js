@@ -1,35 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-30T10:48:18+09:00",
+  "generated_at": "2026-12-31T10:32:36+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-30",
-      "name": "D'ESPAIRSRAY LIVE 2026「CLIMAX」",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "18:00",
-      "end": "20:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-64179c16b111"
-    },
-    {
-      "date": "2026-12-30",
-      "name": "桑田佳祐 夏祭りツアー 2026 supported by カンロ",
-      "venue": "横浜アリーナ",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 17000,
-      "audience": "youth",
-      "notes": "OPEN 16:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "yokohama-arena.co.jp",
-      "id": "yokohama-d33d9c0da890"
-    },
     {
       "date": "2026-12-31",
       "name": "福山☆冬の大感謝祭 其の二十四 — 福山雅治",
@@ -198,49 +172,28 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 13:30。",
       "source": "yokohama-arena.co.jp",
       "id": "yokohama-12aa6d97ea6f"
+    },
+    {
+      "date": "2027-01-13",
+      "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
+      "venue": "Kアリーナ横浜",
+      "category": "concert",
+      "start": "17:00",
+      "end": "20:00",
+      "attendance": 20000,
+      "audience": "youth",
+      "notes": "OPEN 15:30。終了時刻は大型アリーナ公演の標準3時間で推定",
+      "source": "k-arena.com",
+      "id": "yokohama-7d76df438fd0"
     }
   ],
   "weather": {
-    "2026-12-30": {
-      "weather_code": "111",
-      "weather": "晴れ　夕方　から　くもり",
-      "pop_max": 0,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 0
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 0
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 11,
-      "temp_max": 11
-    },
     "2026-12-31": {
-      "weather_code": "212",
-      "weather": "くもり　時々　晴れ　夜　雨",
+      "weather_code": "214",
+      "weather": "くもり　夜　雨",
       "pop_max": 80,
       "hourly": [
         {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 10
-        },
-        {
           "start_min": 360,
           "end_min": 720,
           "pop": 0
@@ -248,7 +201,7 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 30
         },
         {
           "start_min": 1080,
@@ -256,15 +209,13 @@ window.TAXI_APP_DATA = {
           "pop": 80
         }
       ],
-      "temp_min": 3,
-      "temp_max": 11
+      "temp_min": 10,
+      "temp_max": 10
     },
     "2027-01-01": {
       "weather_code": "102",
-      "weather": "晴れ　一時　雨",
+      "weather": "晴れ　未明　雨",
       "pop_max": 50,
-      "temp_min": 2,
-      "temp_max": 15,
       "hourly": [
         {
           "start_min": 0,
@@ -274,19 +225,21 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 50
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 50
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 50
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 4,
+      "temp_max": 14
     },
     "2027-01-02": {
       "weather_code": "101",
