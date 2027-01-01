@@ -1,22 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-31T10:33:24+09:00",
+  "generated_at": "2027-01-01T10:49:48+09:00",
   "region": "osaka",
-  "source": "自動取得: kyoceradome-osaka.jp",
+  "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2026-12-31",
-      "name": "なにわ男子 なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～",
-      "venue": "京セラドーム大阪",
-      "category": "concert",
-      "start": "22:00",
-      "end": "01:00",
-      "attendance": 45000,
-      "audience": "general",
-      "notes": "終了時刻はドームイベントの標準3時間で推定",
-      "source": "kyoceradome-osaka.jp",
-      "id": "osaka-8a4dae1c2735"
-    },
     {
       "date": "2027-01-01",
       "name": "なにわ男子 なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～",
@@ -29,6 +16,32 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-96b61c17ab0b"
+    },
+    {
+      "date": "2027-01-03",
+      "name": "関西ジュニア",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "17:30",
+      "end": "20:30",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-8a1cee3750af"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "関西ジュニア（1回目）",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "12:30",
+      "end": "15:30",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-3d52537d1619"
     },
     {
       "date": "2027-01-04",
@@ -44,6 +57,32 @@ window.TAXI_APP_DATA = {
       "id": "osaka-6d3033d67fc6"
     },
     {
+      "date": "2027-01-04",
+      "name": "関西ジュニア（2回目）",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "17:00",
+      "end": "20:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-06ac04e43abd"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "関西ジュニア（1回目）",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "12:30",
+      "end": "15:30",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-34287222b883"
+    },
+    {
       "date": "2027-01-05",
       "name": "Snow Man Snow Man DOME TOUR 2026-2027 ALL SUITE",
       "venue": "京セラドーム大阪",
@@ -55,6 +94,19 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-a4a1e10746c3"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "関西ジュニア（2回目）",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "17:00",
+      "end": "20:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-8e1003b1c137"
     },
     {
       "date": "2027-01-06",
@@ -70,6 +122,19 @@ window.TAXI_APP_DATA = {
       "id": "osaka-ad4eb5e1d90d"
     },
     {
+      "date": "2027-01-06",
+      "name": "Plastic Tree Plastic Treeメジャーデビュー30周年“樹念” New Song Showcase 2027 〜West Side〜",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "17:30",
+      "end": "20:00",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 16:30。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-f9e8da6ea145"
+    },
+    {
       "date": "2027-01-07",
       "name": "Snow Man Snow Man DOME TOUR 2026-2027 ALL SUITE",
       "venue": "京セラドーム大阪",
@@ -81,6 +146,58 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-cdcd9a2a33c4"
+    },
+    {
+      "date": "2027-01-08",
+      "name": "Gero",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-21de7049d329"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "NANIMONO / AZATOY / hakanai OTONA CHILD.presents『超HAKONIWA！』",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "14:30",
+      "end": "17:00",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-8a5af5bb5168"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "阿部顕嵐 ALAN ABE “空音” TOUR 2027（1回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "15:00",
+      "end": "17:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-618311d29d75"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "LIVE SDD 2027",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "16:00",
+      "end": "19:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-1f964b0867bd"
     },
     {
       "date": "2027-01-10",
@@ -96,6 +213,45 @@ window.TAXI_APP_DATA = {
       "id": "osaka-9223d9ccb245"
     },
     {
+      "date": "2027-01-10",
+      "name": "阿部顕嵐 ALAN ABE “空音” TOUR 2027（2回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-a4abf2ed5adb"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "Lienel Lienel New Year Party 〜あけおめ2027〜（1回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "14:00",
+      "end": "16:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 13:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-9c68fe42e8db"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "LIVE SDD BICYCLE 2027",
+      "venue": "大阪城ホール",
+      "category": "concert",
+      "start": "16:00",
+      "end": "19:00",
+      "attendance": 16000,
+      "audience": "general",
+      "notes": "終了時刻は大型ホール公演の標準3時間で推定",
+      "source": "osaka-johall.com",
+      "id": "osaka-bcb9fbd2ccba"
+    },
+    {
       "date": "2027-01-11",
       "name": "Hey!Say!JUMP Hey!Say!JUMP DOME TOUR 2026-2027 Juliet",
       "venue": "京セラドーム大阪",
@@ -109,6 +265,32 @@ window.TAXI_APP_DATA = {
       "id": "osaka-1e747f5ffb13"
     },
     {
+      "date": "2027-01-11",
+      "name": "Lienel Lienel New Year Party 〜あけおめ2027〜（2回目）",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-e64aa63926f6"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "菅叶和 菅叶和 NEW BORN LIVE",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-66488fc00c6b"
+    },
+    {
       "date": "2027-01-12",
       "name": "Hey!Say!JUMP Hey!Say!JUMP DOME TOUR 2026-2027 Juliet",
       "venue": "京セラドーム大阪",
@@ -120,44 +302,28 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻はドームイベントの標準3時間で推定",
       "source": "kyoceradome-osaka.jp",
       "id": "osaka-10184daa6fa1"
+    },
+    {
+      "date": "2027-01-12",
+      "name": "SUEDE / BLOC PARTY rockinʼon sonic extra",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-858d420dda74"
     }
   ],
   "weather": {
-    "2026-12-31": {
-      "weather_code": "214",
-      "weather": "くもり　昼前　から　雨",
-      "pop_max": 80,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 50
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 80
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 80
-        }
-      ],
-      "temp_min": 9,
-      "temp_max": 9
-    },
     "2027-01-01": {
       "weather_code": "200",
-      "weather": "くもり　所により　雪か雨",
+      "weather": "くもり　所により　昼過ぎ　から　雪か雨",
       "pop_max": 30,
       "hourly": [
         {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 30
-        },
-        {
           "start_min": 360,
           "end_min": 720,
           "pop": 20
@@ -165,7 +331,7 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 30
         },
         {
           "start_min": 1080,
@@ -173,42 +339,43 @@ window.TAXI_APP_DATA = {
           "pop": 20
         }
       ],
-      "temp_min": 7,
+      "temp_min": 8,
       "temp_max": 9
     },
     "2027-01-02": {
       "weather_code": "201",
-      "pop_max": 30,
-      "temp_min": 2,
-      "temp_max": 8,
+      "weather": "くもり　昼過ぎ　まで　時々　晴れ　所により　雪か雨",
+      "pop_max": 20,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 20
         }
-      ]
+      ],
+      "temp_min": 2,
+      "temp_max": 8
     },
     "2027-01-03": {
       "weather_code": "201",
       "pop_max": 30,
       "temp_min": 3,
-      "temp_max": 7,
+      "temp_max": 8,
       "hourly": [
         {
           "start_min": 0,
@@ -315,21 +482,51 @@ window.TAXI_APP_DATA = {
           "pop": 20
         }
       ]
+    },
+    "2027-01-07": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 2,
+      "temp_max": 8,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
+        }
+      ]
     }
   },
   "fetch_stats": [
     {
       "source": "zepp",
-      "count": 47
+      "count": 28
     },
     {
       "source": "kyocera_dome",
-      "count": 27
+      "count": 16
+    },
+    {
+      "source": "osaka_johall",
+      "count": 8
     }
   ],
   "errors": [
-    "[npb] 取得失敗 https://npb.jp/games/2026/schedule_12_detail.html: HTTP Error 404: Not Found",
-    "[npb] 取得失敗 https://npb.jp/games/2027/schedule_01_detail.html: HTTP Error 404: Not Found",
-    "[osaka_johall] 取得失敗 https://www.osaka-johall.com/event/: <urlopen error timed out>"
+    "[npb] 取得失敗 https://npb.jp/games/2027/schedule_01_detail.html: HTTP Error 404: Not Found"
   ]
 };

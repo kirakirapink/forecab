@@ -1,47 +1,21 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2026-12-31T10:32:36+09:00",
+  "generated_at": "2027-01-01T10:49:35+09:00",
   "region": "yokohama",
   "source": "自動取得: k-arena.com + yokohama-arena.co.jp + zepp.co.jp",
   "events": [
     {
-      "date": "2026-12-31",
-      "name": "福山☆冬の大感謝祭 其の二十四 — 福山雅治",
-      "venue": "Kアリーナ横浜",
-      "category": "concert",
-      "start": "16:00",
-      "end": "19:00",
-      "attendance": 20000,
-      "audience": "youth",
-      "notes": "OPEN 14:30。終了時刻は大型アリーナ公演の標準3時間で推定",
-      "source": "k-arena.com",
-      "id": "yokohama-9ea2c017528d"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "安倍霊明（アベレージ）、味野環九郎（アジ吉）、神崎治（おらんじ〜な）、橘かげまる（影。/かげまる） 、葛城司（Shiron）、ザ!!!コーラボーイ!!!（瀬⼾あさひ）、ジャック⾺ウアー（⾺⼈）、ヒロ ヤマモト（ちゃげぽよ。）、ブラックジャックス（あんない）、 元難波 登（ペレ夫） Dream On Live 2026-2027（1回目）",
+      "date": "2027-01-03",
+      "name": "DANCE HOLIC Dance Holic - The Opening Game 2027!!",
       "venue": "KT Zepp Yokohama",
       "category": "concert",
-      "start": "18:00",
-      "end": "20:30",
+      "start": "17:00",
+      "end": "19:30",
       "attendance": 2100,
       "audience": "youth",
-      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "notes": "OPEN 16:30。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
-      "id": "yokohama-baeb21126d23"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "安倍霊明（アベレージ）、味野環九郎（アジ吉）、神崎治（おらんじ〜な）、橘かげまる（影。/かげまる） 、葛城司（Shiron）、ザ!!!コーラボーイ!!!（瀬⼾あさひ）、ジャック⾺ウアー（⾺⼈）、ヒロ ヤマモト（ちゃげぽよ。）、ブラックジャックス（あんない）、 元難波 登（ペレ夫） Dream On Live 2026-2027（2回目）",
-      "venue": "KT Zepp Yokohama",
-      "category": "concert",
-      "start": "23:00",
-      "end": "01:30",
-      "attendance": 2100,
-      "audience": "youth",
-      "notes": "OPEN 22:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "yokohama-d8a293eecd10"
+      "id": "yokohama-183aee562bff"
     },
     {
       "date": "2027-01-04",
@@ -58,6 +32,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2027-01-05",
+      "name": "ふぉ~ゆ~ ENTA!9 4U. Zepp in de SHOW（1回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "13:00",
+      "end": "15:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 12:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-5f0ef2a482b3"
+    },
+    {
+      "date": "2027-01-05",
       "name": "Travis Japan Concert Tour 2027 Jewelry Basket（1回目）",
       "venue": "横浜アリーナ",
       "category": "concert",
@@ -71,6 +58,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2027-01-05",
+      "name": "ふぉ~ゆ~ ENTA!9 4U. Zepp in de SHOW（2回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-7c3006b81037"
+    },
+    {
+      "date": "2027-01-05",
       "name": "Travis Japan Concert Tour 2027 Jewelry Basket（2回目）",
       "venue": "横浜アリーナ",
       "category": "concert",
@@ -81,6 +81,32 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "yokohama-arena.co.jp",
       "id": "yokohama-7c6afd61eedc"
+    },
+    {
+      "date": "2027-01-06",
+      "name": "ふぉ~ゆ~ ENTA!9 4U. Zepp in de SHOW（1回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "13:00",
+      "end": "15:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 12:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-c556724868ab"
+    },
+    {
+      "date": "2027-01-06",
+      "name": "ふぉ~ゆ~ ENTA!9 4U. Zepp in de SHOW（2回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-e718e81614d6"
     },
     {
       "date": "2027-01-06",
@@ -110,6 +136,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2027-01-07",
+      "name": "阿部顕嵐SPECIAL GUEST : YUKI (MADKID)（1st公演、2nd公演共） ALAN ABE “空音” TOUR 2027（1回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "15:00",
+      "end": "17:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 14:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-42c79460e887"
+    },
+    {
+      "date": "2027-01-07",
       "name": "Travis Japan Concert Tour 2027 Jewelry Basket（2回目）",
       "venue": "横浜アリーナ",
       "category": "concert",
@@ -120,6 +159,32 @@ window.TAXI_APP_DATA = {
       "notes": "終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "yokohama-arena.co.jp",
       "id": "yokohama-34200ebd340d"
+    },
+    {
+      "date": "2027-01-07",
+      "name": "阿部顕嵐SPECIAL GUEST : YUKI (MADKID)（1st公演、2nd公演共） ALAN ABE “空音” TOUR 2027（2回目）",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-90773f83f8f5"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "▼Singer 齋藤知輝（吉野 Singer） 小林太郎（晶 Singer） あじっこ（リンドウ Singer） Kradness（マイｋ Singer） スタンガン（真珠 Singer） Takuya IDE（ヒース MC） しゃけみー（柘榴 Singer） ▼Dancer J（ソテツ Image Dancer） SASA（夜光 Image Dancer） 泰智（黒曜 Image Dancer） Shumei（鷹見 Image Dancer） MITSU（シン Image Dancer） Takuto Yamazaki（大牙 Image Dancer） choro（メノウ Image Dancer） Ao!（真珠 Image Dancer） ShuN.（ネコメ Image Dancer） TORA（ミズキ Image Dancer） SHIMa（リコ Image Dancer） TAKAHIRO（金剛 Image Dancer） Haruto（ヒナタ Image Dancer） KENZO MASUDA（モクレン Image Dancer） RYOSUKE.（クー Image Dancer） 巽imustat（玻璃 Image Dancer） PASSION（カス Image Dancer） BLACK LIVE -Rise of Starless-",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-98de90307780"
     },
     {
       "date": "2027-01-09",
@@ -133,6 +198,19 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:00。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "k-arena.com",
       "id": "yokohama-cd7ded5a413a"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "▼Singer 齋藤知輝（吉野 Singer） 小林太郎（晶 Singer） あじっこ（リンドウ Singer） Kradness（マイｋ Singer） スタンガン（真珠 Singer） Takuya IDE（ヒース MC） しゃけみー（柘榴 Singer） ▼Dancer J（ソテツ Image Dancer） SASA（夜光 Image Dancer） 泰智（黒曜 Image Dancer） Shumei（鷹見 Image Dancer） MITSU（シン Image Dancer） Takuto Yamazaki（大牙 Image Dancer） choro（メノウ Image Dancer） Ao!（真珠 Image Dancer） ShuN.（ネコメ Image Dancer） TORA（ミズキ Image Dancer） SHIMa（リコ Image Dancer） TAKAHIRO（金剛 Image Dancer） Haruto（ヒナタ Image Dancer） KENZO MASUDA（モクレン Image Dancer） RYOSUKE.（クー Image Dancer） 巽imustat（玻璃 Image Dancer） PASSION（カス Image Dancer） BLACK LIVE -Rise of Starless-",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "16:00",
+      "end": "18:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 15:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-1b491107cc36"
     },
     {
       "date": "2027-01-10",
@@ -174,6 +252,32 @@ window.TAXI_APP_DATA = {
       "id": "yokohama-12aa6d97ea6f"
     },
     {
+      "date": "2027-01-11",
+      "name": "Base Ball Bear 新春ベースボールベアーちゃん祭りツアー2027",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "17:00",
+      "end": "19:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 16:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-2cee2835975f"
+    },
+    {
+      "date": "2027-01-12",
+      "name": "優⾥ / LET ME KNOW 優⾥ちゃんねる Presents THE NEXT",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-bba9c1e06ea1"
+    },
+    {
       "date": "2027-01-13",
       "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
       "venue": "Kアリーナ横浜",
@@ -185,52 +289,49 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 15:30。終了時刻は大型アリーナ公演の標準3時間で推定",
       "source": "k-arena.com",
       "id": "yokohama-7d76df438fd0"
+    },
+    {
+      "date": "2027-01-13",
+      "name": "優⾥ / THE ALTO 優⾥ちゃんねる Presents THE NEXT",
+      "venue": "KT Zepp Yokohama",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2100,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "yokohama-f2523c084f24"
+    },
+    {
+      "date": "2027-01-14",
+      "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
+      "venue": "Kアリーナ横浜",
+      "category": "concert",
+      "start": "17:00",
+      "end": "20:00",
+      "attendance": 20000,
+      "audience": "youth",
+      "notes": "OPEN 15:30。終了時刻は大型アリーナ公演の標準3時間で推定",
+      "source": "k-arena.com",
+      "id": "yokohama-e19752d32bae"
     }
   ],
   "weather": {
-    "2026-12-31": {
-      "weather_code": "214",
-      "weather": "くもり　夜　雨",
-      "pop_max": 80,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 0
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 30
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 80
-        }
-      ],
-      "temp_min": 10,
-      "temp_max": 10
-    },
     "2027-01-01": {
-      "weather_code": "102",
-      "weather": "晴れ　未明　雨",
-      "pop_max": 50,
+      "weather_code": "101",
+      "weather": "晴れ　昼過ぎ　まで　時々　くもり　所により　明け方　雨",
+      "pop_max": 10,
       "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 50
-        },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 0
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 0
+          "pop": 10
         },
         {
           "start_min": 1080,
@@ -238,36 +339,37 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 4,
-      "temp_max": 14
+      "temp_min": 15,
+      "temp_max": 15
     },
     "2027-01-02": {
-      "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 2,
-      "temp_max": 10,
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 0,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 0
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 0
         }
-      ]
+      ],
+      "temp_min": 2,
+      "temp_max": 10
     },
     "2027-01-03": {
       "weather_code": "101",
@@ -328,7 +430,7 @@ window.TAXI_APP_DATA = {
     "2027-01-05": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 3,
+      "temp_min": 4,
       "temp_max": 11,
       "hourly": [
         {
@@ -380,24 +482,51 @@ window.TAXI_APP_DATA = {
           "pop": 20
         }
       ]
+    },
+    "2027-01-07": {
+      "weather_code": "201",
+      "pop_max": 30,
+      "temp_min": 3,
+      "temp_max": 9,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 30
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 30
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 30
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 30
+        }
+      ]
     }
   },
   "fetch_stats": [
     {
       "source": "zepp",
-      "count": 29
+      "count": 20
     },
     {
       "source": "k_arena",
-      "count": 25
+      "count": 11
     },
     {
       "source": "yokohama_arena",
-      "count": 35
+      "count": 19
     }
   ],
   "errors": [
-    "[npb] 取得失敗 https://npb.jp/games/2026/schedule_12_detail.html: HTTP Error 404: Not Found",
     "[npb] 取得失敗 https://npb.jp/games/2027/schedule_01_detail.html: HTTP Error 404: Not Found"
   ]
 };
