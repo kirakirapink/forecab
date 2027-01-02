@@ -1,74 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2027-01-01T10:49:24+09:00",
+  "generated_at": "2027-01-02T10:51:04+09:00",
   "region": "tokyo",
-  "source": "自動取得: ariake-arena.tokyo + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + zepp.co.jp + 年次マスタ",
+  "source": "自動取得: ariake-arena.tokyo + kabuki-bito.jp + kageki.hankyu.co.jp/revue + nntt.jac.go.jp + shopping-sumitomo-rd.com/tokyo_garden_theater + t-i-forum.co.jp + zepp.co.jp + 年次マスタ",
   "events": [
-    {
-      "date": "2027-01-01",
-      "name": "初詣（明治神宮）",
-      "venue": "明治神宮",
-      "category": "festival",
-      "start": "00:00",
-      "end": "03:00",
-      "attendance": 800000,
-      "audience": "senior_wealthy",
-      "notes": "元日0時前後と早朝6-10時にピーク。年配富裕層の正装客中心。原宿駅は規制",
-      "source": "年次マスタ",
-      "id": "tokyo-796d5e572ede"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "初詣（浅草寺）",
-      "venue": "浅草寺",
-      "category": "festival",
-      "start": "00:00",
-      "end": "03:00",
-      "attendance": 500000,
-      "audience": "general",
-      "notes": "元日0時前後と早朝にピーク。仲見世通り規制で雷門外側で拾う",
-      "source": "年次マスタ",
-      "id": "tokyo-57cf9b112593"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "くるみ割り人形",
-      "venue": "新国立劇場（オペラパレス）",
-      "category": "theater",
-      "start": "14:00",
-      "end": "17:00",
-      "attendance": 1541,
-      "audience": "senior_wealthy",
-      "notes": "ジャンル: ballet。会場キャパ約1814席。終演時刻は180分想定。",
-      "source": "nntt.jac.go.jp",
-      "id": "tokyo-61ec34c2b48f"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "花組『エリザベート－愛と死の輪舞（ロンド）－』",
-      "venue": "東京宝塚劇場",
-      "category": "theater",
-      "start": "15:30",
-      "end": "18:30",
-      "attendance": 2000,
-      "audience": "senior_wealthy",
-      "notes": "土日は11時回あり。月曜は標準休演日として除外",
-      "source": "kageki.hankyu.co.jp/revue",
-      "id": "tokyo-a2b2db785f45"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "鈴木愛理 鈴⽊愛理 LIVE PARTY No Live, No Life 元旦SP〜25周年に伴う推狂計画の件について〜",
-      "venue": "Zepp DiverCity",
-      "category": "concert",
-      "start": "16:00",
-      "end": "18:30",
-      "attendance": 2400,
-      "audience": "youth",
-      "notes": "OPEN 15:00。終了時刻はライブハウス標準の2時間30分で推定",
-      "source": "zepp.co.jp",
-      "id": "tokyo-cccf2019bc98"
-    },
     {
       "date": "2027-01-02",
       "name": "初春大歌舞伎（昼の部）",
@@ -200,6 +135,19 @@ window.TAXI_APP_DATA = {
       "id": "tokyo-b9e09cf4a4dc"
     },
     {
+      "date": "2027-01-03",
+      "name": "チャイコフスキー・バレエ劇場「白鳥の湖」",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "senior_wealthy",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-e89cc8aa8f3b"
+    },
+    {
       "date": "2027-01-04",
       "name": "初春大歌舞伎（昼の部）",
       "venue": "歌舞伎座",
@@ -237,6 +185,32 @@ window.TAXI_APP_DATA = {
       "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
       "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
       "id": "tokyo-4a97c2d482d4"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-f3c0fd8d9679"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-dd02b7c235ae"
     },
     {
       "date": "2027-01-04",
@@ -330,6 +304,32 @@ window.TAXI_APP_DATA = {
       "id": "tokyo-095ab423ab1b"
     },
     {
+      "date": "2027-01-05",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-5fb40a88f050"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-c85575564323"
+    },
+    {
       "date": "2027-01-06",
       "name": "初春大歌舞伎（昼の部）",
       "venue": "歌舞伎座",
@@ -408,6 +408,32 @@ window.TAXI_APP_DATA = {
       "id": "tokyo-288860774a72"
     },
     {
+      "date": "2027-01-06",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-c4866cd152c7"
+    },
+    {
+      "date": "2027-01-06",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-aef579227841"
+    },
+    {
       "date": "2027-01-07",
       "name": "初春大歌舞伎（昼の部）",
       "venue": "歌舞伎座",
@@ -471,6 +497,45 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "tokyo-69e5cf65e3e6"
+    },
+    {
+      "date": "2027-01-07",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-917ca28e19c2"
+    },
+    {
+      "date": "2027-01-07",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-4005631ce5b4"
+    },
+    {
+      "date": "2027-01-07",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-70e5d57331be"
     },
     {
       "date": "2027-01-07",
@@ -549,6 +614,71 @@ window.TAXI_APP_DATA = {
       "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
       "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
       "id": "tokyo-3cbe0e55d116"
+    },
+    {
+      "date": "2027-01-08",
+      "name": "CHIC（シック）",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-6da08176d983"
+    },
+    {
+      "date": "2027-01-08",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-b5f245b36369"
+    },
+    {
+      "date": "2027-01-08",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-a6b4a49b797e"
+    },
+    {
+      "date": "2027-01-08",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-e8334f6a185e"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "大江戸骨董市",
+      "venue": "東京国際フォーラム",
+      "category": "festival",
+      "start": "09:00",
+      "end": "16:00",
+      "attendance": 5000,
+      "audience": "general",
+      "notes": "催事想定。日中開催で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-16fa0e727d6a"
     },
     {
       "date": "2027-01-09",
@@ -643,6 +773,71 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2027-01-09",
+      "name": "大和IR主催 プレミアム新春株式講演会",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-0e57e262bf0e"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-56adb6ed12c9"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-37f5954102cb"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-342e7a9a8644"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "東京ディズニーシー®25周年“スパークリング・ジュビリー”イン・コンサート",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-5de329a46440"
+    },
+    {
+      "date": "2027-01-09",
       "name": "Lienel Lienel New Year Party 〜あけおめ2027〜（2回目）",
       "venue": "Zepp Haneda",
       "category": "concert",
@@ -653,6 +848,19 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "tokyo-fc50d4b4fa44"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "ベストフリーマーケット",
+      "venue": "東京国際フォーラム",
+      "category": "festival",
+      "start": "09:00",
+      "end": "16:00",
+      "attendance": 5000,
+      "audience": "general",
+      "notes": "催事想定。日中開催で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-9997bfec1129"
     },
     {
       "date": "2027-01-10",
@@ -785,6 +993,58 @@ window.TAXI_APP_DATA = {
       "id": "tokyo-6c9c7c52a24e"
     },
     {
+      "date": "2027-01-10",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-dd24a1aa41c7"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-d2dcaa452bbb"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-65ccfdccc675"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "東京ディズニーシー®25周年“スパークリング・ジュビリー”イン・コンサート",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-c3b30927dfe9"
+    },
+    {
       "date": "2027-01-11",
       "name": "初春大歌舞伎（昼の部）",
       "venue": "歌舞伎座",
@@ -902,6 +1162,71 @@ window.TAXI_APP_DATA = {
       "id": "tokyo-3393c6b2b35c"
     },
     {
+      "date": "2027-01-11",
+      "name": "SOLOPRENEUR SUMMIT 2027",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-5968f60a2fc4"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "The Godfather LIVE｜ゴッドファーザー シネマ・コンサート",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 4000,
+      "audience": "general",
+      "notes": "コンサート想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-fbcb6665e897"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "J-CULTURE FEST presents 関連講演 江⼾時代にも流⾏した『源⽒物語』／基礎講座・特別講座",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-d1a8804bbcca"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "J-CULTURE FEST presents 東京国際フォーラム開館30周年記念 詩楽劇『浮雲は天に濡れつつ～源氏物語より葵上～』",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 3000,
+      "audience": "general",
+      "notes": "公演詳細不明。コンサート想定（18:30開演）で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-8ec38320067e"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-b51e4718750e"
+    },
+    {
       "date": "2027-01-12",
       "name": "初春大歌舞伎（昼の部）",
       "venue": "歌舞伎座",
@@ -965,6 +1290,19 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "tokyo-329fc6453e9a"
+    },
+    {
+      "date": "2027-01-12",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-d893b47472ea"
     },
     {
       "date": "2027-01-13",
@@ -1043,6 +1381,19 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 17:30。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "tokyo-f72f25f73408"
+    },
+    {
+      "date": "2027-01-13",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-6ac5436d0f95"
     },
     {
       "date": "2027-01-13",
@@ -1189,6 +1540,19 @@ window.TAXI_APP_DATA = {
     },
     {
       "date": "2027-01-14",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-ed4bb0fc4af7"
+    },
+    {
+      "date": "2027-01-14",
       "name": "阿部顕嵐 SPECIAL GUEST1st公演：荒木飛羽 2nd公演：荒木飛羽 / 古屋呂敏 ALAN ABE “空音” TOUR 2027（2回目）",
       "venue": "Zepp DiverCity",
       "category": "concert",
@@ -1199,33 +1563,165 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "tokyo-3a266d005d33"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "初春大歌舞伎（昼の部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "11:00",
+      "end": "15:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の昼の部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-3d47df01f04a"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "ラ・ボエーム",
+      "venue": "新国立劇場（オペラパレス）",
+      "category": "theater",
+      "start": "14:00",
+      "end": "17:30",
+      "attendance": 1541,
+      "audience": "senior_wealthy",
+      "notes": "ジャンル: opera。会場キャパ約1814席。終演時刻は210分想定。",
+      "source": "nntt.jac.go.jp",
+      "id": "tokyo-a711018be26e"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "大相撲一月場所（初場所）",
+      "venue": "両国国技館",
+      "category": "sports",
+      "start": "15:00",
+      "end": "18:00",
+      "attendance": 11000,
+      "audience": "senior_wealthy",
+      "notes": "初場所15日間。新年最初の本場所で観客層が特に厚い。打ち出し後の銀座・赤坂方面が定石。日付は要確認",
+      "source": "年次マスタ",
+      "id": "tokyo-28853535ebee"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "花組『エリザベート－愛と死の輪舞（ロンド）－』",
+      "venue": "東京宝塚劇場",
+      "category": "theater",
+      "start": "15:30",
+      "end": "18:30",
+      "attendance": 2000,
+      "audience": "senior_wealthy",
+      "notes": "土日は11時回あり。月曜は標準休演日として除外",
+      "source": "kageki.hankyu.co.jp/revue",
+      "id": "tokyo-33facdb5298e"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "初春大歌舞伎（夜の部）",
+      "venue": "歌舞伎座",
+      "category": "theater",
+      "start": "16:30",
+      "end": "21:00",
+      "attendance": 1500,
+      "audience": "senior_wealthy",
+      "notes": "歌舞伎の夜の部。観客約1,808席で年配富裕層中心。終演時刻は推定。",
+      "source": "kabuki-bito.jp",
+      "id": "tokyo-dd639a77198f"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "ONEW 2027 ONEW CONCERT [ONEW THE LIVE : SOAR] IN JAPAN",
+      "venue": "東京ガーデンシアター",
+      "category": "concert",
+      "start": "18:00",
+      "end": "21:00",
+      "attendance": 7000,
+      "audience": "youth",
+      "notes": "ジャンル: コンサート・ショー。開演時刻は一覧に未掲載のため18:00と仮置き",
+      "source": "shopping-sumitomo-rd.com/tokyo_garden_theater",
+      "id": "tokyo-547eea9e3362"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "2027 SEO IN GUK FANMEETING ACOUSTIC LIVE TOUR 午前０時（00：00） in JAPAN",
+      "venue": "東京国際フォーラム",
+      "category": "concert",
+      "start": "18:00",
+      "end": "20:30",
+      "attendance": 4000,
+      "audience": "youth",
+      "notes": "ファンミ・K-POP想定。若年層中心で18時開演推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-e19c5571025d"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "えんそく えんそく20周年DVD「終末から来た青春映画」発売記念大ワンマン 「イイコの新未来～ボクラの21世紀解答詩編～」",
+      "venue": "Zepp Shinjuku",
+      "category": "concert",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 1500,
+      "audience": "youth",
+      "notes": "OPEN 17:45。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-d2dd8931c280"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "The Four of Us",
+      "venue": "新国立劇場（小劇場）",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:00",
+      "attendance": 397,
+      "audience": "general",
+      "notes": "ジャンル: play。会場キャパ約468席。終演時刻は150分想定。",
+      "source": "nntt.jac.go.jp",
+      "id": "tokyo-851b32e46c18"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "宝塚歌劇 雪組公演 『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
+      "venue": "東京国際フォーラム",
+      "category": "theater",
+      "start": "18:30",
+      "end": "21:30",
+      "attendance": 4000,
+      "audience": "senior_wealthy",
+      "notes": "クラシック・オペラ想定。18:30開演で推定",
+      "source": "t-i-forum.co.jp",
+      "id": "tokyo-9c386abad091"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "きいやま商店 きいやま商店ツアー 〜かりゆし50祭〜",
+      "venue": "Zepp DiverCity",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2400,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-bf23be5a5d25"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "SHANK / 10-FEET SHANK \"THE TOUR FINAL STAGE\"",
+      "venue": "Zepp Haneda",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2900,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "tokyo-dd83f7de45d1"
     }
   ],
   "weather": {
-    "2027-01-01": {
-      "weather_code": "101",
-      "weather": "晴れ　昼過ぎ　から　夕方　くもり　所により　雨　で　雷を伴う",
-      "pop_max": 20,
-      "hourly": [
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 10
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 20
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 0
-        }
-      ],
-      "temp_min": 15,
-      "temp_max": 15
-    },
     "2027-01-02": {
       "weather_code": "100",
       "weather": "晴れ",
@@ -1252,62 +1748,64 @@ window.TAXI_APP_DATA = {
           "pop": 0
         }
       ],
-      "temp_min": 1,
-      "temp_max": 10
+      "temp_min": 11,
+      "temp_max": 11
     },
     "2027-01-03": {
+      "weather_code": "100",
+      "weather": "晴れ",
+      "pop_max": 10,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 0
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 0
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 10
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 0
+        }
+      ],
+      "temp_min": 1,
+      "temp_max": 9
+    },
+    "2027-01-04": {
       "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 2,
+      "weather": "晴れ　時々　くもり",
+      "pop_max": 10,
+      "temp_min": 0,
       "temp_max": 9,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
-        }
-      ]
-    },
-    "2027-01-04": {
-      "weather_code": "101",
-      "pop_max": 20,
-      "temp_min": 1,
-      "temp_max": 10,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 20
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 20
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 20
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 20
+          "pop": 10
         }
       ]
     },
@@ -1315,7 +1813,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "101",
       "pop_max": 20,
       "temp_min": 2,
-      "temp_max": 11,
+      "temp_max": 12,
       "hourly": [
         {
           "start_min": 0,
@@ -1343,7 +1841,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "101",
       "pop_max": 20,
       "temp_min": 2,
-      "temp_max": 11,
+      "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
@@ -1371,7 +1869,7 @@ window.TAXI_APP_DATA = {
       "weather_code": "201",
       "pop_max": 30,
       "temp_min": 2,
-      "temp_max": 9,
+      "temp_max": 10,
       "hourly": [
         {
           "start_min": 0,
@@ -1392,6 +1890,62 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 30
+        }
+      ]
+    },
+    "2027-01-08": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 2,
+      "temp_max": 10,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
+        }
+      ]
+    },
+    "2027-01-09": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 1,
+      "temp_max": 11,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
         }
       ]
     }
@@ -1419,11 +1973,11 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "nntt",
-      "count": 51
+      "count": 50
     },
     {
       "source": "kabukiza",
-      "count": 72
+      "count": 74
     },
     {
       "source": "national_stadium",
@@ -1447,11 +2001,11 @@ window.TAXI_APP_DATA = {
     },
     {
       "source": "annual",
-      "count": 8
+      "count": 7
     },
     {
       "source": "forum",
-      "count": 0
+      "count": 38
     }
   ],
   "errors": [

@@ -1,22 +1,9 @@
 // このファイルは自動生成。直接編集せず tools/fetch_events.py で再生成する
 window.TAXI_APP_DATA = {
-  "generated_at": "2027-01-01T10:49:48+09:00",
+  "generated_at": "2027-01-02T10:51:26+09:00",
   "region": "osaka",
   "source": "自動取得: kyoceradome-osaka.jp + osaka-johall.com + zepp.co.jp",
   "events": [
-    {
-      "date": "2027-01-01",
-      "name": "なにわ男子 なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～",
-      "venue": "京セラドーム大阪",
-      "category": "concert",
-      "start": "18:00",
-      "end": "21:00",
-      "attendance": 45000,
-      "audience": "general",
-      "notes": "終了時刻はドームイベントの標準3時間で推定",
-      "source": "kyoceradome-osaka.jp",
-      "id": "osaka-96b61c17ab0b"
-    },
     {
       "date": "2027-01-03",
       "name": "関西ジュニア",
@@ -315,14 +302,45 @@ window.TAXI_APP_DATA = {
       "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
       "source": "zepp.co.jp",
       "id": "osaka-858d420dda74"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "JamsCollection JamsCollection Zepp Tour -in OSAKA-",
+      "venue": "Zepp Namba",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2500,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-40ea4d9d83bf"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "go!go!vanillas go!go!vanillas presents「ぼくらのタイマン上等ツアー」※ワンマン",
+      "venue": "Zepp Osaka Bayside",
+      "category": "concert",
+      "start": "19:00",
+      "end": "21:30",
+      "attendance": 2800,
+      "audience": "youth",
+      "notes": "OPEN 18:00。終了時刻はライブハウス標準の2時間30分で推定",
+      "source": "zepp.co.jp",
+      "id": "osaka-dd5f2ccd96aa"
     }
   ],
   "weather": {
-    "2027-01-01": {
-      "weather_code": "200",
-      "weather": "くもり　所により　昼過ぎ　から　雪か雨",
-      "pop_max": 30,
+    "2027-01-02": {
+      "weather_code": "201",
+      "weather": "くもり　時々　晴れ　所により　雪",
+      "pop_max": 20,
       "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
         {
           "start_min": 360,
           "end_min": 720,
@@ -331,7 +349,7 @@ window.TAXI_APP_DATA = {
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 1080,
@@ -340,97 +358,70 @@ window.TAXI_APP_DATA = {
         }
       ],
       "temp_min": 8,
-      "temp_max": 9
-    },
-    "2027-01-02": {
-      "weather_code": "201",
-      "weather": "くもり　昼過ぎ　まで　時々　晴れ　所により　雪か雨",
-      "pop_max": 20,
-      "hourly": [
-        {
-          "start_min": 0,
-          "end_min": 360,
-          "pop": 20
-        },
-        {
-          "start_min": 360,
-          "end_min": 720,
-          "pop": 10
-        },
-        {
-          "start_min": 720,
-          "end_min": 1080,
-          "pop": 20
-        },
-        {
-          "start_min": 1080,
-          "end_min": 1440,
-          "pop": 20
-        }
-      ],
-      "temp_min": 2,
       "temp_max": 8
     },
     "2027-01-03": {
       "weather_code": "201",
-      "pop_max": 30,
-      "temp_min": 3,
-      "temp_max": 8,
+      "weather": "くもり　時々　晴れ　山地　では　昼前　まで　雪",
+      "pop_max": 20,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 30
+          "pop": 20
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 30
+          "pop": 10
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 30
+          "pop": 10
         }
-      ]
+      ],
+      "temp_min": 3,
+      "temp_max": 8
     },
     "2027-01-04": {
-      "weather_code": "101",
-      "pop_max": 20,
+      "weather_code": "111",
+      "weather": "晴れ　後　くもり",
+      "pop_max": 30,
       "temp_min": 3,
       "temp_max": 9,
       "hourly": [
         {
           "start_min": 0,
           "end_min": 360,
-          "pop": 20
+          "pop": 30
         },
         {
           "start_min": 360,
           "end_min": 720,
-          "pop": 20
+          "pop": 30
         },
         {
           "start_min": 720,
           "end_min": 1080,
-          "pop": 20
+          "pop": 30
         },
         {
           "start_min": 1080,
           "end_min": 1440,
-          "pop": 20
+          "pop": 30
         }
       ]
     },
     "2027-01-05": {
       "weather_code": "101",
       "pop_max": 20,
-      "temp_min": 4,
+      "temp_min": 3,
       "temp_max": 9,
       "hourly": [
         {
@@ -456,9 +447,9 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2027-01-06": {
-      "weather_code": "101",
+      "weather_code": "201",
       "pop_max": 20,
-      "temp_min": 3,
+      "temp_min": 2,
       "temp_max": 9,
       "hourly": [
         {
@@ -484,6 +475,34 @@ window.TAXI_APP_DATA = {
       ]
     },
     "2027-01-07": {
+      "weather_code": "200",
+      "pop_max": 40,
+      "temp_min": 3,
+      "temp_max": 8,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 40
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 40
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 40
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 40
+        }
+      ]
+    },
+    "2027-01-08": {
       "weather_code": "201",
       "pop_max": 30,
       "temp_min": 2,
@@ -508,6 +527,34 @@ window.TAXI_APP_DATA = {
           "start_min": 1080,
           "end_min": 1440,
           "pop": 30
+        }
+      ]
+    },
+    "2027-01-09": {
+      "weather_code": "101",
+      "pop_max": 20,
+      "temp_min": 3,
+      "temp_max": 10,
+      "hourly": [
+        {
+          "start_min": 0,
+          "end_min": 360,
+          "pop": 20
+        },
+        {
+          "start_min": 360,
+          "end_min": 720,
+          "pop": 20
+        },
+        {
+          "start_min": 720,
+          "end_min": 1080,
+          "pop": 20
+        },
+        {
+          "start_min": 1080,
+          "end_min": 1440,
+          "pop": 20
         }
       ]
     }
